@@ -1,0 +1,968 @@
+{
+ "_id": "dLNMXJPN6jil6nJW",
+ "name": "Carrasco da Tormenta (Lefeu Caçador)",
+ "type": "npc",
+ "img": "icons/svg/mystery-man.svg",
+ "folder": "xQnxwwHlCBYhBNGQ",
+ "system": {
+  "atributos": {
+   "for": {
+    "value": 0,
+    "bonus": 0,
+    "base": 10,
+    "racial": 0
+   },
+   "des": {
+    "value": 0,
+    "bonus": 0,
+    "base": 8,
+    "racial": 0
+   },
+   "con": {
+    "value": 0,
+    "bonus": 0,
+    "base": 8,
+    "racial": 0
+   },
+   "int": {
+    "value": 0,
+    "bonus": 0,
+    "base": 2,
+    "racial": 0
+   },
+   "sab": {
+    "value": 0,
+    "bonus": 0,
+    "base": 3,
+    "racial": 0
+   },
+   "car": {
+    "value": 0,
+    "bonus": 0,
+    "base": -4,
+    "racial": 0
+   }
+  },
+  "attributes": {
+   "cd": 19,
+   "pv": {
+    "value": 480,
+    "min": -500,
+    "max": 480,
+    "temp": 0
+   },
+   "pm": {
+    "value": 0,
+    "min": 0,
+    "max": 0,
+    "temp": 0
+   },
+   "movement": {
+    "burrow": {
+     "base": 0,
+     "bonus": []
+    },
+    "climb": {
+     "base": 15,
+     "bonus": []
+    },
+    "fly": {
+     "base": 0,
+     "bonus": []
+    },
+    "swim": {
+     "base": 0,
+     "bonus": []
+    },
+    "walk": {
+     "base": 15,
+     "bonus": []
+    },
+    "unit": "m",
+    "hover": false,
+    "tags": []
+   },
+   "defesa": {
+    "base": 35,
+    "value": 0,
+    "outros": 0,
+    "atributo": "des",
+    "pda": 0,
+    "bonus": [],
+    "condi": 0
+   },
+   "sentidos": {
+    "value": [
+     "escuro",
+     "cegas"
+    ],
+    "custom": ""
+   },
+   "conjuracao": "int",
+   "nivel": {
+    "value": 1,
+    "xp": {
+     "value": 0,
+     "pct": 0,
+     "proximo": 0
+    }
+   },
+   "nd": 13.0,
+   "carga": {
+    "value": 0,
+    "base": 10,
+    "bonus": [],
+    "max": 0,
+    "pct": 0,
+    "encumbered": false,
+    "atributo": "for",
+    "limit": 0
+   },
+   "treino": 0
+  },
+  "detalhes": {
+   "biography": {
+    "value": "<p><strong>ND 13</strong> — Monstro (lefeu) Grande</p><p>O executor das hostes lefeu enviado para massacrar paladinos e campeões dos deuses. Seus membros se esticam e transformam em cutelos de matéria avermelhada cristalina.</p><p><strong>Sentidos:</strong> Visão no escuro, percepção às cegas 24m. <strong>Deslocamento:</strong> 15m (10q), escalada 15m (10q).</p><p>Resistências: dano 10, acido 20 | Imunidades: Acertos críticos, efeitos mentais, veneno</p><p><strong>Perícias:</strong> Acrobacia +25, Atletismo +27, Furtividade +25, Intimidação +24</p>"
+   },
+   "raca": "",
+   "tipo": "mon",
+   "divindade": "",
+   "equipamento": "",
+   "resistencias": "Resistências: dano 10, acido 20 | Imunidades: Acertos críticos, efeitos mentais, veneno",
+   "tesouro": "Nenhum",
+   "role": "solo",
+   "origem": "",
+   "ataquescac": "Cutelo Biológico Vorpal x4 +32 (3d8+18, 18/x3)",
+   "movimento": "15m (10q), escalada 15m (10q)",
+   "ataquesad": ""
+  },
+  "tracos": {
+   "tamanho": "gra",
+   "resistencias": {
+    "perda": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "acido": {
+     "value": 20,
+     "base": 20,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "corte": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "eletricidade": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "essencia": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "fogo": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "frio": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "impacto": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "luz": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "psiquico": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "perfuracao": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "trevas": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "dano": {
+     "value": 10,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    }
+   },
+   "ic": {
+    "value": [],
+    "custom": ""
+   },
+   "idiomas": {
+    "value": [
+     "comum"
+    ]
+   },
+   "profArmaduras": {
+    "value": []
+   },
+   "profArmas": {
+    "value": []
+   }
+  },
+  "dinheiro": {
+   "tl": 0,
+   "to": 0,
+   "tp": 0,
+   "tc": 0
+  },
+  "pericias": {
+   "acro": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 11,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ades": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "atle": {
+    "value": 0,
+    "atributo": "for",
+    "outros": 11,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "atua": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "cava": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "conh": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "cura": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "dipl": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "enga": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "fort": {
+    "value": 0,
+    "atributo": "con",
+    "outros": 12,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "furt": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 11,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "guer": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inic": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 10,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inti": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 22,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "intu": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inve": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "joga": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ladi": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "luta": {
+    "value": 0,
+    "atributo": "for",
+    "outros": 16,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "mist": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "nobr": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ofi0": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "perc": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 12,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "pilo": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "pont": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "refl": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 11,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "reli": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "sobr": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "vont": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 12,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "_pc0": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": true,
+    "label": ""
+   }
+  }
+ },
+ "items": [
+  {
+   "_id": "mXNbmwxsPmoKJlvg",
+   "name": "Cutelo Biológico Vorpal x4",
+   "type": "arma",
+   "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Cutelo Biológico Vorpal x4: ataque +32, dano 3d8+18 (corte profano anticriativo), crítico 18/x3.</p>",
+     "unidentified": ""
+    },
+    "source": "",
+    "equipado": 1,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "32",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "3d8+18",
+        "corte",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 18,
+    "criticoX": 3,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {},
+   "sort": 100000,
+   "_key": "!actors.items!dLNMXJPN6jil6nJW.mXNbmwxsPmoKJlvg"
+  },
+  {
+   "_id": "Xw6dpWgd3CqxtM7W",
+   "name": "Chacina Sem Trégua",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p><em>Passiva</em></p><p>Para cada acerto crítico que desfere na rodada, recebe um ataque corpo a corpo adicional imediato como ação livre.</p>",
+     "unidentified": ""
+    },
+    "source": "",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {},
+   "sort": 200000,
+   "_key": "!actors.items!dLNMXJPN6jil6nJW.Xw6dpWgd3CqxtM7W"
+  },
+  {
+   "_id": "cUfQzwTyWHDoglSO",
+   "name": "Golpe Decapitador Vorpal",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p><em>Passiva</em></p><p>Em um acerto crítico, o alvo deve passar em Fortitude CD 29 ou tem um membro ou cabeça decepada, caindo a 0 PV instantaneamente.</p>",
+     "unidentified": ""
+    },
+    "source": "",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {},
+   "sort": 200001,
+   "_key": "!actors.items!dLNMXJPN6jil6nJW.cUfQzwTyWHDoglSO"
+  },
+  {
+   "_id": "fBzHOUNeh6ZDP48y",
+   "name": "Passo da Anticriação (Movimento)",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p><em>Ativa</em></p><p>Teleporta-se instantaneamente até 18m sem provocar ataques de oportunidade, ressurgindo em névoa vermelha tóxica.</p>",
+     "unidentified": ""
+    },
+    "source": "",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {},
+   "sort": 200002,
+   "_key": "!actors.items!dLNMXJPN6jil6nJW.fBzHOUNeh6ZDP48y"
+  }
+ ],
+ "effects": [],
+ "flags": {
+  "tormenta20": {
+   "version": "1.3.0.0"
+  },
+  "ameacas-complementares-t20": {
+   "nd": "13"
+  }
+ },
+ "prototypeToken": {
+  "name": "Carrasco da Tormenta (Lefeu Caçador)",
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "displayName": 20,
+  "bar1": {
+   "attribute": "attributes.pv"
+  },
+  "bar2": {
+   "attribute": "attributes.pm"
+  },
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  }
+ },
+ "_key": "!actors!dLNMXJPN6jil6nJW"
+}

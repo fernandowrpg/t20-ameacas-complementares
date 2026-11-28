@@ -1,0 +1,49 @@
+{
+  "id": "ameacas-complementares-t20",
+  "title": "Ameaças Complementares (Tormenta20)",
+  "description": "Compendium com as ameaças das exportações que ainda não existem no sistema Tormenta20 nem no Bestiário de Arton.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "fernandowrpg"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "tormenta20",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "ameacas-complementares",
+      "label": "Ameaças Complementares",
+      "path": "packs/ameacas-complementares",
+      "type": "Actor",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Ameaças Complementares",
+      "sorting": "a",
+      "packs": [
+        "ameacas-complementares"
+      ]
+    }
+  ],
+  "url": "https://github.com/fernandowrpg/t20-ameacas-complementares",
+  "manifest": "https://github.com/fernandowrpg/t20-ameacas-complementares/releases/latest/download/module.json",
+  "download": "https://github.com/fernandowrpg/t20-ameacas-complementares/releases/latest/download/ameacas-complementares-t20.zip"
+}

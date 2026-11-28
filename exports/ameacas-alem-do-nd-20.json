@@ -1,0 +1,814 @@
+{
+  "categoria": "Ameaças de Arton - ND S, S+ e Além do Nível 20 (Ameaças Épicas e Divinas)",
+  "total_criaturas": 10,
+  "descricao_faixa": "Entidades divinas, Lordes da Tormenta, Dragões-Reis e cataclismos vivos cujas fichas utilizam a escala de ND S e S+ (equivalentes a desafios para grupos de nível 20 munidos de itens divinos e sinergias lendárias).",
+  "criaturas": [
+    {
+      "nome": "Sckhar, o Rei dos Dragões Vermelhos",
+      "nd": "S+",
+      "tipo": "Monstro (dragão)",
+      "tamanho": "Colossal",
+      "descricao": "O governante tirânico e vaidoso do reino de Sckharshantallas. Um dos seres mais antigos e poderosos de todo o continente, Sckhar é a encarnação suprema do fogo, da arrogância dracônica e da tirania absoluta.",
+      "iniciativa": 28,
+      "percepcao": 26,
+      "sentidos": "Visão no escuro, percepção às cegas 30m, faro",
+      "defesa": 65,
+      "pontos_de_vida": 3500,
+      "pontos_de_mana": 250,
+      "fortitude": 38,
+      "reflexos": 32,
+      "vontade": 40,
+      "resistencias": {
+        "rd": 40,
+        "resistencia_magia": "+5 em testes contra magias"
+      },
+      "imunidades": [
+        "Fogo",
+        "Dano de acertos críticos",
+        "Paralisia",
+        "Sono",
+        "Atordoamento",
+        "Efeitos mentais"
+      ],
+      "vulnerabilidades": [
+        "Frio"
+      ],
+      "deslocamento": "18m (12q), voo 45m (30q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida Vorpal",
+          "ataque": "+55",
+          "dano": "6d12+45",
+          "critico": "19/x3",
+          "tipo_dano": "perfuração mais 6d12 fogo"
+        },
+        {
+          "arma": "Garras x2",
+          "ataque": "+55",
+          "dano": "4d10+40",
+          "critico": "19",
+          "tipo_dano": "corte"
+        },
+        {
+          "arma": "Asas x2",
+          "ataque": "+52",
+          "dano": "3d10+35",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        },
+        {
+          "arma": "Golpe de Cauda",
+          "ataque": "+52",
+          "dano": "4d12+40",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Inferno Dracônico (Padrão, 10 PM)",
+          "tipo": "Ativa",
+          "descricao": "Sckhar expele um cone de 45m de fogo primordial que incinera tudo em seu caminho. Causa 40d12 pontos de dano de fogo (Reflexos CD 50 reduz à metade). Criaturas que falham no teste entram em chamas eternas sofrendo 6d12 de dano no início de cada turno."
+        },
+        {
+          "nome": "Soberania Dracônica",
+          "tipo": "Passiva",
+          "descricao": "Sckhar possui 4 ações padrão por rodada e pode conjurar magias arcanas de até 5º círculo sem gastar ações ou componentes materiais, como ações livres."
+        },
+        {
+          "nome": "Presença Aterradora Divina",
+          "tipo": "Passiva",
+          "descricao": "No início do combate, todos os inimigos a até 60m devem realizar um teste de Vontade CD 48. Falha impõe a condição em pânico por 1d4 rodadas; sucesso impõe abalado por toda a cena."
+        },
+        {
+          "nome": "Forja das Escamas de Rubi",
+          "tipo": "Passiva",
+          "descricao": "Qualquer arma de corpo a corpo não-mágica que atinja Sckhar é derretida e destruída instantaneamente. Armas mágicas sofrem 30 de dano de fogo a cada acerto."
+        }
+      ],
+      "atributos": {
+        "for": 16,
+        "des": 6,
+        "con": 15,
+        "int": 12,
+        "sab": 10,
+        "car": 14
+      },
+      "pericias": [
+        "Conhecimento +35",
+        "Diplomacia +38",
+        "Enganação +38",
+        "Guerra +36",
+        "Intimidação +44",
+        "Misticismo +40"
+      ],
+      "tesouro": "Tesouro Quádruplo Épico (incluindo artefatos e a Coroa de Sckhar)."
+    },
+    {
+      "nome": "Garlackdhor, o General Lefeu (Lorde da Tormenta)",
+      "nd": "S+",
+      "tipo": "Aberração (lefeu)",
+      "tamanho": "Colossal",
+      "descricao": "Um dos terríveis Lordes da Tormenta que comandam as Áreas de Tormenta. Uma monstruosidade biomecânica e informe de matéria vermelha viva, quitina pulsante e olhos múltiplos que viola as leis da realidade.",
+      "iniciativa": 30,
+      "percepcao": 28,
+      "sentidos": "Visão no escuro, percepção às cegas 60m, imunidade a ilusão",
+      "defesa": 62,
+      "pontos_de_vida": 4000,
+      "pontos_de_mana": 300,
+      "fortitude": 42,
+      "reflexos": 35,
+      "vontade": 45,
+      "resistencias": {
+        "rd": 50,
+        "resistencia_corrosao": "Absorve dano de ácido e matéria vermelha"
+      },
+      "imunidades": [
+        "Acertos críticos",
+        "Efeitos de morte",
+        "Veneno",
+        "Paralisia",
+        "Sono",
+        "Atordoamento",
+        "Dano mental",
+        "Metamorfose"
+      ],
+      "vulnerabilidades": [
+        "Nenhuma conhecida (requer armas com matéria vermelha ou intervenção divina)"
+      ],
+      "deslocamento": "15m (10q), voo 30m (20q), natação 15m",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Foices de Matéria Vermelha x4",
+          "ataque": "+58",
+          "dano": "6d10+48",
+          "critico": "18/x4",
+          "tipo_dano": "corte e corrosão lefeu"
+        },
+        {
+          "arma": "Tentáculos Vorpais x4",
+          "ataque": "+54",
+          "dano": "4d12+40",
+          "critico": "19",
+          "tipo_dano": "impacto e constrição"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Aura de Ruptura da Realidade",
+          "tipo": "Passiva",
+          "descricao": "No início do turno de Garlackdhor, qualquer criatura em alcance médio (30m) deve fazer um teste de Vontade CD 48 ou perderá 2d10 PM e sofrerá a condição confuso. Magias conjuradas nessa área exigem teste de Misticismo CD 45 para não se autodestruírem."
+        },
+        {
+          "nome": "Chuva Rubra Corrosiva (Padrão, 15 PM)",
+          "tipo": "Ativa",
+          "descricao": "Garlackdhor convoca uma tempestade ácida de matéria lefeu em um raio de 60m. Causa 35d10 pontos de dano de ácido corrosivo e destrói 1d4 melhorias de armaduras e escudos atingidos (Reflexos CD 48 reduz à metade)."
+        },
+        {
+          "nome": "Geração Espontânea de Lefeu",
+          "tipo": "Ativa",
+          "descricao": "Com uma ação livre por rodada, Garlackdhor expele de sua carne informe 1d4 Algozes da Tormenta (ND 10) ou 2d6 Chasqueadores (ND 5) totalmente funcionais."
+        },
+        {
+          "nome": "Corpo Aberrante Imortal",
+          "tipo": "Passiva",
+          "descricao": "Garlackdhor possui regeneração 80. Enquanto o Coração da Área de Tormenta estiver intacto, mesmo que reduzido a 0 PV ele se desfaz em fumaça rubra e regenera completamente em 1d4 dias."
+        }
+      ],
+      "atributos": {
+        "for": 17,
+        "des": 8,
+        "con": 16,
+        "int": 10,
+        "sab": 12,
+        "car": 8
+      },
+      "pericias": [
+        "Guerra +42",
+        "Intimidação +46",
+        "Misticismo +40",
+        "Percepção +38"
+      ],
+      "tesouro": "Nenhum (apenas matéria vermelha pura e relíquias corrompidas)."
+    },
+    {
+      "nome": "Atranupur, a Mente Enxame (Lorde da Tormenta)",
+      "nd": "S+",
+      "tipo": "Aberração (lefeu)",
+      "tamanho": "Descomunal",
+      "descricao": "Um Lorde da Tormenta focado em intriga psíquica, controle mental em escala continental e distorção da sanidade. Atranupur comanda hordas inteiras de invasores com sua mente incompreensível.",
+      "iniciativa": 32,
+      "percepcao": 30,
+      "sentidos": "Sentido sísmico 60m, percepção às cegas 90m, clarividência onipresente",
+      "defesa": 58,
+      "pontos_de_vida": 3200,
+      "pontos_de_mana": 450,
+      "fortitude": 36,
+      "reflexos": 34,
+      "vontade": 52,
+      "resistencias": {
+        "rd": 35,
+        "imunidade_magia": "Imune a magias arcanas de 1º a 3º círculo"
+      },
+      "imunidades": [
+        "Dano psíquico",
+        "Ilusão",
+        "Encantamento",
+        "Paralisia",
+        "Sono",
+        "Atordoamento"
+      ],
+      "vulnerabilidades": [],
+      "deslocamento": "Voo 24m (16q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Tentáculos Psíquicos x6",
+          "ataque": "+50",
+          "dano": "3d10+30",
+          "critico": "19",
+          "tipo_dano": "impacto e 4d8 dreno mental"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Colapso Sináptico Continental (Padrão, 20 PM)",
+          "tipo": "Ativa",
+          "descricao": "Atranupur dispara uma onda mental invisível em raio de 90m. Todas as criaturas vivas sofrem 30d8 pontos de dano psíquico e ficam atordoadas por 1d4 rodadas (Vontade CD 52 reduz à metade e evita atordoamento). Inimigos mortos por esta habilidade têm seus cérebros consumidos e erguem-se como aberrações lefeu."
+        },
+        {
+          "nome": "Dominação em Massa",
+          "tipo": "Ativa",
+          "descricao": "Atranupur pode forçar até 3 criaturas simultaneamente a realizarem testes de Vontade CD 50; falhas colocam os alvos sob controle mental total (efeito idêntico a Marionete permanente)."
+        },
+        {
+          "nome": "Teleporte Quântico Lefeu",
+          "tipo": "Livre",
+          "descricao": "Uma vez por rodada como ação livre, Atranupur pode se teletransportar para qualquer ponto a até 120m sem provocar ataques de oportunidade."
+        }
+      ],
+      "atributos": {
+        "for": 8,
+        "des": 10,
+        "con": 14,
+        "int": 18,
+        "sab": 16,
+        "car": 12
+      },
+      "pericias": [
+        "Conhecimento +48",
+        "Enganação +45",
+        "Intimidação +46",
+        "Misticismo +48"
+      ],
+      "tesouro": "Artefatos mentais lefeu e núcleos de matéria rubra pura."
+    },
+    {
+      "nome": "Avatar de Arsenal (Deus Maior da Guerra)",
+      "nd": "S+",
+      "tipo": "Construto / Divindade",
+      "tamanho": "Médio",
+      "descricao": "A manifestação física do Deus Maior da Guerra em Arton. Um guerreiro de armadura negra impenetrável e armas lendárias em constante transmutação, que busca a batalha final e o teste supremo de coragem.",
+      "iniciativa": 35,
+      "percepcao": 28,
+      "sentidos": "Visão no escuro, percepção às cegas 30m, visão da verdade",
+      "defesa": 68,
+      "pontos_de_vida": 3800,
+      "pontos_de_mana": 350,
+      "fortitude": 45,
+      "reflexos": 38,
+      "vontade": 44,
+      "resistencias": {
+        "rd": 50,
+        "resistencia_fisica": "Imune a desarmar, quebrar ou manobras"
+      },
+      "imunidades": [
+        "Dano de acertos críticos",
+        "Efeitos de morte",
+        "Paralisia",
+        "Sono",
+        "Atordoamento",
+        "Venenos",
+        "Doenças",
+        "Fadiga"
+      ],
+      "vulnerabilidades": [],
+      "deslocamento": "12m (8q), teleporte livre",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "A Martelo Sagrado da Guerra (Holy Avenger)",
+          "ataque": "+60",
+          "dano": "6d12+55",
+          "critico": "18/x4",
+          "tipo_dano": "impacto e fogo divino (ignora RD)"
+        },
+        {
+          "arma": "Espada Destruidora Vorpal",
+          "ataque": "+60",
+          "dano": "5d10+50",
+          "critico": "17/x3",
+          "tipo_dano": "corte e eletricidade"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "O Clamor da Batalha Eterna",
+          "tipo": "Passiva",
+          "descricao": "Arsenal possui 4 ações padrão por rodada. Seus ataques ignoram qualquer redução de dano (RD) mundana ou mágica."
+        },
+        {
+          "nome": "Arsenal Supremo",
+          "tipo": "Livre",
+          "descricao": "Com uma ação livre, Arsenal pode materializar qualquer arma mundana, mágica ou artefato que já existiu na história de Arton em suas mãos."
+        },
+        {
+          "nome": "Devastação em Linha da Morte (Padrão, 15 PM)",
+          "tipo": "Ativa",
+          "descricao": "Arsenal desfere um golpe que racha o solo e divide os céus em uma linha de 60m. Causa 30d12 pontos de dano físico absoluto mais 20d12 de fogo sagrado (Reflexos CD 50 reduz à metade)."
+        },
+        {
+          "nome": "Espírito Guerreiro Inquebrável",
+          "tipo": "Reação",
+          "descricao": "Sempre que sofre dano que o reduziria a 0 PV, Arsenal gasta 30 PM e continua em pé com 500 PV por mais 1d4 rodadas."
+        }
+      ],
+      "atributos": {
+        "for": 18,
+        "des": 10,
+        "con": 16,
+        "int": 12,
+        "sab": 12,
+        "car": 10
+      },
+      "pericias": [
+        "Atletismo +45",
+        "Guerra +50",
+        "Intimidação +48",
+        "Luta +52",
+        "Pontaria +48"
+      ],
+      "tesouro": "Artefatos de Guerra Supremos (Kishin, Holy Avenger e Armadura Divina)."
+    },
+    {
+      "nome": "Avatar de Thwor Khoshkothruk (Deus dos Duyshidakk)",
+      "nd": "S+",
+      "tipo": "Humanoide / Divindade (goblinóide)",
+      "tamanho": "Grande",
+      "descricao": "A forma divina viva do Criador da Aliança Negra e Deus do Futuro e dos Duyshidakk. O avatar de Thwor personifica a superação dos oprimidos, o fim do ciclo antigo e a marcha inevitável do progresso.",
+      "iniciativa": 32,
+      "percepcao": 30,
+      "sentidos": "Visão no escuro, percepção às cegas 30m",
+      "defesa": 64,
+      "pontos_de_vida": 3600,
+      "pontos_de_mana": 280,
+      "fortitude": 44,
+      "reflexos": 36,
+      "vontade": 48,
+      "resistencias": {
+        "rd": 45,
+        "resistencia_divina": "Imune a magias divinas hostis de círculos inferiores a 5º"
+      },
+      "imunidades": [
+        "Medo",
+        "Encantamento",
+        "Efeitos de morte",
+        "Paralisia",
+        "Sono",
+        "Atordoamento"
+      ],
+      "vulnerabilidades": [],
+      "deslocamento": "15m (10q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Machado da Flecha de Fogo",
+          "ataque": "+58",
+          "dano": "6d12+52",
+          "critico": "18/x4",
+          "tipo_dano": "corte e chamas estelares divinas"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "A Marcha Inevitável",
+          "tipo": "Passiva",
+          "descricao": "O Avatar de Thwor não pode ter seu deslocamento reduzido por qualquer efeito mundano ou mágico. Todos os aliados a até 30m recebem +10 em testes de ataque e Defesa."
+        },
+        {
+          "nome": "O Golpe que Matou a Morte (Padrão, 20 PM)",
+          "tipo": "Ativa",
+          "descricao": "Thwor canaliza o poder do cometa que destruiu Ragnar. Desfere um golpe devastador em alvo único que causa 40d12+50 pontos de dano e força o alvo a passar num teste de Fortitude CD 52 ou morrerá imediatamente (mesmo imune a morte)."
+        },
+        {
+          "nome": "Vontade dos Desvalidos",
+          "tipo": "Passiva",
+          "descricao": "Thwor recupera 60 PV no início de cada rodada enquanto houver inimigos hostis em seu campo de visão."
+        }
+      ],
+      "atributos": {
+        "for": 17,
+        "des": 8,
+        "con": 16,
+        "int": 14,
+        "sab": 15,
+        "car": 12
+      },
+      "pericias": [
+        "Atletismo +44",
+        "Diplomacia +42",
+        "Guerra +48",
+        "Intimidação +46",
+        "Luta +50"
+      ],
+      "tesouro": "Artefato O Machado de Ragnarque e o Estandarte da Aliança."
+    },
+    {
+      "nome": "Avatar de Valkaria (Deusa da Humanidade e da Ambição)",
+      "nd": "S+",
+      "tipo": "Espírito / Divindade",
+      "tamanho": "Médio a Enorme (variável)",
+      "descricao": "A Deusa Maior da Aventura, Liberdade e Ambição. Sua manifestação é uma heroína deslumbrante e intrépida que empunha correntes arrebentadas e a centelha do infinito potencial mortal.",
+      "iniciativa": 38,
+      "percepcao": 34,
+      "sentidos": "Visão verdadeira, percepção espiritual 60m",
+      "defesa": 66,
+      "pontos_de_vida": 3400,
+      "pontos_de_mana": 500,
+      "fortitude": 40,
+      "reflexos": 44,
+      "vontade": 48,
+      "resistencias": {
+        "rd": 40,
+        "imunidade_restricao": "Imune a paralisia, aprisionamento, lentidão ou qualquer efeito limitador"
+      },
+      "imunidades": [
+        "Morte",
+        "Paralisia",
+        "Petrificação",
+        "Sono",
+        "Confusão",
+        "Efeitos mentais negativos"
+      ],
+      "vulnerabilidades": [],
+      "deslocamento": "18m (12q), voo 36m (24q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Correntes da Liberdade",
+          "ataque": "+56",
+          "dano": "5d10+40",
+          "critico": "18/x3",
+          "tipo_dano": "impacto e energia radiante pura"
+        },
+        {
+          "arma": "Estocada do Pioneiro",
+          "ataque": "+56",
+          "dano": "4d12+38",
+          "critico": "17/x3",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Inspiração Infinita",
+          "tipo": "Passiva",
+          "descricao": "Valkaria tem 3 ações padrão por turno e pode agir em qualquer ordem de iniciativa que desejar, sobrepondo-se aos outros participantes."
+        },
+        {
+          "nome": "Salto do Destino (Reação, 10 PM)",
+          "tipo": "Reação",
+          "descricao": "Quando um ataque for acertá-la, Valkaria reescreve a probabilidade, fazendo com que o atacante role novamente com desvantagem severa (–10 no ataque)."
+        },
+        {
+          "nome": "O Rugido da Ambição (Padrão, 25 PM)",
+          "tipo": "Ativa",
+          "descricao": "Emite uma onda de puro entusiasmo heroico em raio de 60m. Inimigos sofrem 30d10 pontos de dano radiante puro e perdem todas as suas imunidades por 1d4 rodadas (Vontade CD 50 reduz à metade)."
+        }
+      ],
+      "atributos": {
+        "for": 14,
+        "des": 16,
+        "con": 14,
+        "int": 15,
+        "sab": 16,
+        "car": 18
+      },
+      "pericias": [
+        "Acrobacia +46",
+        "Atletismo +44",
+        "Diplomacia +50",
+        "Iniciativa +48",
+        "Misticismo +46"
+      ],
+      "tesouro": "Artefatos de Valkaria e a Chama da Ambição."
+    },
+    {
+      "nome": "Kishin, o Titã Destruidor de Reinos",
+      "nd": "S",
+      "tipo": "Construto / Monstro",
+      "tamanho": "Colossal",
+      "descricao": "Uma fortaleza viva construída nas eras antigas com ligas desconhecidas e corações de estrelas caídas. Kishin foi despertado para aniquilar exércitos inteiros e transformar fortalezas de pedra em poeira fina.",
+      "iniciativa": 20,
+      "percepcao": 22,
+      "sentidos": "Sentido sísmico 120m, visão no escuro",
+      "defesa": 60,
+      "pontos_de_vida": 3000,
+      "pontos_de_mana": 200,
+      "fortitude": 44,
+      "reflexos": 26,
+      "vontade": 36,
+      "resistencias": {
+        "rd": 45,
+        "resistencia_cerco": "Imune a dano de armas normais de cerco"
+      },
+      "imunidades": [
+        "Dano crítico",
+        "Venenos",
+        "Doenças",
+        "Efeitos mentais",
+        "Atordoamento",
+        "Paralisia",
+        "Sono",
+        "Dano de eletricidade"
+      ],
+      "vulnerabilidades": [],
+      "deslocamento": "18m (12q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Punho Sísmico Colossal x2",
+          "ataque": "+54",
+          "dano": "8d12+50",
+          "critico": "19/x3",
+          "tipo_dano": "impacto e demolição"
+        },
+        {
+          "arma": "Pisada Esmagadora",
+          "ataque": "+52",
+          "dano": "10d10+55",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Canhão de Ruína Cósmica (Completa, 20 PM)",
+          "tipo": "Ativa",
+          "descricao": "Kishin abre sua carapaça peitoral e dispara um feixe de plasma concentrado em uma linha de 120m. Causa 35d12 de dano de força e destrói estruturas e barreiras mágicas (Reflexos CD 46 reduz à metade)."
+        },
+        {
+          "nome": "Terremoto Contínuo",
+          "tipo": "Passiva",
+          "descricao": "A cada rodada que Kishin se move, todas as criaturas no solo a até 30m dele devem fazer um teste de Reflexos CD 44 ou caem caídas e sofrem 4d10 de impacto."
+        },
+        {
+          "nome": "Carapaça Inabalável",
+          "tipo": "Passiva",
+          "descricao": "Qualquer ataque que cause menos de 45 de dano após a RD de Kishin é ignorado inteiramente."
+        }
+      ],
+      "atributos": {
+        "for": 20,
+        "des": 4,
+        "con": 18,
+        "int": 4,
+        "sab": 8,
+        "car": 2
+      },
+      "pericias": [
+        "Atletismo +48",
+        "Intimidação +42"
+      ],
+      "tesouro": "Centenas de blocos de adamante, núcleos arcanos puros e tesouro de cerco."
+    },
+    {
+      "nome": "Beluhga, o Espírito da Rainha dos Dragões Brancos",
+      "nd": "S",
+      "tipo": "Morto-vivo (espírito, dragão)",
+      "tamanho": "Colossal",
+      "descricao": "O espírito etéreo e vingativo da soberana das Montanhas Uivantes, morta no passado pelos heróis de Arton. Sua manifestação é uma tempestade de gelo senciente com olhos azuis glaciais ardendo em mágoa.",
+      "iniciativa": 26,
+      "percepcao": 28,
+      "sentidos": "Visão no escuro, percepção às cegas 45m",
+      "defesa": 60,
+      "pontos_de_vida": 2800,
+      "pontos_de_mana": 350,
+      "fortitude": 38,
+      "reflexos": 34,
+      "vontade": 44,
+      "resistencias": {
+        "rd": 35,
+        "incorporea": "Sofre apenas metade do dano de ataques corporais mágicos; imune a dano mundano"
+      },
+      "imunidades": [
+        "Frio absoluto",
+        "Venenos",
+        "Sono",
+        "Paralisia",
+        "Dano crítico",
+        "Efeitos de morte"
+      ],
+      "vulnerabilidades": [
+        "Fogo"
+      ],
+      "deslocamento": "Voo 30m (20q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida Espectral",
+          "ataque": "+52",
+          "dano": "4d12+35",
+          "critico": "19",
+          "tipo_dano": "frio e dreno de 2d6 PM"
+        },
+        {
+          "arma": "Garras Fantasmagóricas x2",
+          "ataque": "+52",
+          "dano": "3d10+30",
+          "critico": "19",
+          "tipo_dano": "frio"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Sopro do Zero Absoluto (Padrão, 15 PM)",
+          "tipo": "Ativa",
+          "descricao": "Beluhga sopra uma rajada espectral de gelo eterno em cone de 30m. Causa 35d8 pontos de dano de frio e petrifica em gelo sólido os alvos que falharem num teste de Fortitude CD 48."
+        },
+        {
+          "nome": "Nevasca Perpétua",
+          "tipo": "Passiva",
+          "descricao": "Uma tempestade de granizo e vento gélido cerca Beluhga em raio de 60m. Fornece camuflagem total a ela e causa 4d8 de frio a cada rodada a qualquer ser na área."
+        },
+        {
+          "nome": "Lamento da Rainha Traída (Reação, 10 PM)",
+          "tipo": "Reação",
+          "descricao": "Quando sofre dano crítico, solta um grito fantasmagórico que causa 20d6 pontos de dano sônico e força todos a até 30m a fazerem Vontade CD 46 para não ficarem apavorados."
+        }
+      ],
+      "atributos": {
+        "for": 12,
+        "des": 8,
+        "con": 14,
+        "int": 12,
+        "sab": 14,
+        "car": 14
+      },
+      "pericias": [
+        "Conhecimento +38",
+        "Intimidação +44",
+        "Misticismo +42",
+        "Percepção +40"
+      ],
+      "tesouro": "Coração de Gelo Eterno de Beluhga e artefatos congelados."
+    },
+    {
+      "nome": "O Devorador Cósmico (Gash, o Verme Celestial)",
+      "nd": "S+",
+      "tipo": "Monstro (titânico)",
+      "tamanho": "Titânico (mais de 100m)",
+      "descricao": "Uma serpente estelar ancestral que nada através do éter planar devorando asteroides, reinos planares menores e civilizações inteiras. Seu corpo brilha com poeira estelar incandescente.",
+      "iniciativa": 22,
+      "percepcao": 26,
+      "sentidos": "Visão estelar infinita, sentido gravitacional 180m",
+      "defesa": 56,
+      "pontos_de_vida": 4500,
+      "pontos_de_mana": 250,
+      "fortitude": 46,
+      "reflexos": 28,
+      "vontade": 42,
+      "resistencias": {
+        "rd": 50,
+        "resistencia_vacuo": "Imune aos efeitos de vácuo, asfixia e radiação planar"
+      },
+      "imunidades": [
+        "Dano de ácido",
+        "Efeitos mentais",
+        "Petrificação",
+        "Dano crítico",
+        "Paralisia"
+      ],
+      "vulnerabilidades": [],
+      "deslocamento": "Voo planar 30m (20q), escavação 20m",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida de Vácuo",
+          "ataque": "+55",
+          "dano": "8d12+55",
+          "critico": "19/x3",
+          "tipo_dano": "perfuração e força gravitacional"
+        },
+        {
+          "arma": "Pancada de Cauda Estelar",
+          "ataque": "+52",
+          "dano": "6d12+45",
+          "critico": "x2",
+          "tipo_dano": "impacto em área"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Engolir Continentes (Padrão)",
+          "tipo": "Ativa",
+          "descricao": "Se acertar uma mordida em criatura de tamanho Descomunal ou menor, pode realizar uma manobra de agarrar imediata (+60). Se vencer, engole a criatura. Em seu estômago estelar, o alvo sofre 20d12 de ácido digestivo e 15d12 de energia pura por turno."
+        },
+        {
+          "nome": "Colapso Gravitacional (Completa, 25 PM)",
+          "tipo": "Ativa",
+          "descricao": "Gash contrai o tecido do espaço em volta de si em um raio de 90m. Todas as criaturas são puxadas 45m em sua direção e sofrem 30d10 pontos de dano de esmagamento gravitacional (Fortitude CD 50 reduz à metade e evita atordoamento)."
+        },
+        {
+          "nome": "Pó Cósmico Regenerativo",
+          "tipo": "Passiva",
+          "descricao": "Gash recupera 100 PV no início de cada rodada através da absorção de poeira mágica e radiação circundante."
+        }
+      ],
+      "atributos": {
+        "for": 22,
+        "des": 5,
+        "con": 20,
+        "int": 2,
+        "sab": 10,
+        "car": 4
+      },
+      "pericias": [
+        "Atletismo +52",
+        "Intimidação +46"
+      ],
+      "tesouro": "Fragmentos estelares divinos, joias celestiais e minérios cósmicos."
+    },
+    {
+      "nome": "Avatar de Kallyadranoch (Deus dos Dragões e do Poder)",
+      "nd": "S+",
+      "tipo": "Monstro / Divindade (dragão)",
+      "tamanho": "Colossal",
+      "descricao": "A personificação divina do Deus Maior do Poder, da Tirania e de todos os Dragões. Um leviatã dracônico de cinco cabeças de cores resplandecentes que comanda todas as forças elementais de Arton simultaneamente.",
+      "iniciativa": 34,
+      "percepcao": 32,
+      "sentidos": "Visão da verdade, percepção às cegas 60m",
+      "defesa": 68,
+      "pontos_de_vida": 4200,
+      "pontos_de_mana": 450,
+      "fortitude": 45,
+      "reflexos": 36,
+      "vontade": 48,
+      "resistencias": {
+        "rd": 50,
+        "resistencia_elemental": "Imune a fogo, frio, ácido, eletricidade e veneno"
+      },
+      "imunidades": [
+        "Morte",
+        "Paralisia",
+        "Sono",
+        "Atordoamento",
+        "Dano crítico",
+        "Efeitos mentais"
+      ],
+      "vulnerabilidades": [],
+      "deslocamento": "18m (12q), voo 45m (30q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "5 Mordidas Elementais",
+          "ataque": "+58 cada",
+          "dano": "5d12+45 cada",
+          "critico": "19/x3",
+          "tipo_dano": "fogo, frio, ácido, eletricidade e trevas"
+        },
+        {
+          "arma": "Garras x2",
+          "ataque": "+55",
+          "dano": "4d10+40",
+          "critico": "19",
+          "tipo_dano": "corte"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Sopro Primordial Quíntuplo (Padrão, 25 PM)",
+          "tipo": "Ativa",
+          "descricao": "As cinco cabeças de Kallyadranoch desferem sopros simultâneos em cones entrelaçados de 45m. Causa 10d10 de fogo, 10d10 de frio, 10d10 de ácido, 10d10 de eletricidade e 10d10 de trevas puras (total de 50d10, Reflexos CD 52 reduz à metade)."
+        },
+        {
+          "nome": "Comando Dracônico Supremo",
+          "tipo": "Passiva",
+          "descricao": "Qualquer criatura do tipo dragão deve ser bem-sucedida num teste de Vontade CD 52 para tentar atacar Kallyadranoch; falha obriga o dragão a se curvar e obedecer às suas ordens."
+        },
+        {
+          "nome": "Poder Desenfreado",
+          "tipo": "Passiva",
+          "descricao": "Kallyadranoch pode conjurar até duas magias arcanas ou divinas de qualquer círculo por rodada como ações livres."
+        }
+      ],
+      "atributos": {
+        "for": 18,
+        "des": 8,
+        "con": 18,
+        "int": 16,
+        "sab": 16,
+        "car": 18
+      },
+      "pericias": [
+        "Conhecimento +46",
+        "Guerra +45",
+        "Intimidação +52",
+        "Misticismo +50"
+      ],
+      "tesouro": "O Maior Tesouro Dracônico do Multiverso (Artefatos de Kallyadranoch)."
+    }
+  ]
+}

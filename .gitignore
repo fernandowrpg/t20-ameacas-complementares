@@ -1,0 +1,4 @@
+packs/
+*.zip
+build/relatorio.json
+__pycache__/

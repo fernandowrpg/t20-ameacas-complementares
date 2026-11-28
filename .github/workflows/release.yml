@@ -1,0 +1,75 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Versão (ex.: 1.0.1)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Definir versão
+        id: ver
+        run: |
+          V="${{ github.event.inputs.version }}"
+          [ -z "$V" ] && V="${GITHUB_REF_NAME#v}"
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+          echo "tag=v$V" >> "$GITHUB_OUTPUT"
+
+      - name: Gerar fontes das ameaças
+        run: python -X utf8 build/gerar.py
+
+      - name: Atualizar module.json
+        env:
+          V: ${{ steps.ver.outputs.version }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ steps.ver.outputs.tag }}
+        run: |
+          python - <<'EOF'
+          import json, os
+          m = json.load(open("module.json", encoding="utf-8"))
+          base = f"https://github.com/{os.environ['REPO']}"
+          m["version"] = os.environ["V"]
+          m["url"] = base
+          m["manifest"] = f"{base}/releases/latest/download/module.json"
+          m["download"] = f"{base}/releases/download/{os.environ['TAG']}/ameacas-complementares-t20.zip"
+          json.dump(m, open("module.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+          EOF
+
+      - name: Empacotar compendium (LevelDB)
+        run: |
+          rm -rf packs
+          npx -y @foundryvtt/foundryvtt-cli@1.1.0 package pack ameacas-complementares \
+            --in src/ameacas --out packs --type Module
+          rm -f packs/*/LOCK
+
+      - name: Montar zip
+        run: zip -r ameacas-complementares-t20.zip module.json packs README.md
+
+      - name: Publicar release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.ver.outputs.tag }}
+          name: ${{ steps.ver.outputs.tag }}
+          generate_release_notes: true
+          files: |
+            module.json
+            ameacas-complementares-t20.zip

@@ -1,0 +1,1415 @@
+{
+  "categoria": "Ameaças de Arton - ND 1/4 ao ND 5",
+  "total_criaturas": 22,
+  "criaturas": [
+    {
+      "nome": "Goblin Salteador",
+      "nd": "1/4",
+      "tipo": "Humanoide (goblin)",
+      "tamanho": "Pequeno",
+      "descricao": "Goblins salteadores atacam em bandos a partir de emboscadas na vegetação ou escombros, usando veneno e furtividade.",
+      "iniciativa": 5,
+      "percepcao": 1,
+      "sentidos": "Visão no escuro",
+      "defesa": 15,
+      "pontos_de_vida": 8,
+      "fortitude": 1,
+      "reflexos": 5,
+      "vontade": 0,
+      "resistencias": {},
+      "imunidades": [],
+      "deslocamento": "9m (6q), escalada 6m (4q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Adaga",
+          "ataque": "+5",
+          "dano": "1d4+1",
+          "critico": "19",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Funda",
+          "ataque": "+5",
+          "dano": "1d4+1",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Ataque Furtivo",
+          "tipo": "Passiva",
+          "descricao": "Uma vez por rodada, se o goblin atingir uma criatura desprevenida ou flanqueada, causa +1d6 pontos de dano adicional."
+        },
+        {
+          "nome": "Espeluncagem",
+          "tipo": "Passiva",
+          "descricao": "O goblin não sofre penalidade de deslocamento por terreno difícil ao escalar e recebe +2 em Furtividade."
+        }
+      ],
+      "atributos": {
+        "for": -1,
+        "des": 3,
+        "con": 1,
+        "int": 0,
+        "sab": 0,
+        "car": -1
+      },
+      "pericias": [
+        "Furtividade +7",
+        "Ladinagem +5"
+      ],
+      "equipamento": [
+        "Adaga",
+        "funda",
+        "pedras de funda x20",
+        "corselete de couro"
+      ],
+      "tesouro": "Metade"
+    },
+    {
+      "nome": "Bandido / Salteador",
+      "nd": "1/2",
+      "tipo": "Humanoide (humano)",
+      "tamanho": "Médio",
+      "descricao": "Ladrões de estrada armados que emboscam viajantes desprevenidos nas rotas comerciais artonianas.",
+      "iniciativa": 4,
+      "percepcao": 2,
+      "sentidos": "Visão normal",
+      "defesa": 14,
+      "pontos_de_vida": 16,
+      "fortitude": 3,
+      "reflexos": 4,
+      "vontade": 1,
+      "resistencias": {},
+      "imunidades": [],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Espada curta",
+          "ataque": "+5",
+          "dano": "1d6+3",
+          "critico": "19",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Besta leve",
+          "ataque": "+5",
+          "dano": "1d8+1",
+          "critico": "19",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Emboscador",
+          "tipo": "Passiva",
+          "descricao": "Recebe +2 em testes de ataque e rolagens de dano na primeira rodada de combate se o alvo estiver desprevenido."
+        }
+      ],
+      "atributos": {
+        "for": 2,
+        "des": 2,
+        "con": 2,
+        "int": 0,
+        "sab": 1,
+        "car": 0
+      },
+      "pericias": [
+        "Enganação +2",
+        "Furtividade +4",
+        "Intimidação +2"
+      ],
+      "equipamento": [
+        "Besta leve",
+        "espada curta",
+        "gibão de couro",
+        "virotes x10"
+      ],
+      "tesouro": "Padrão"
+    },
+    {
+      "nome": "Soldado Purista",
+      "nd": "1",
+      "tipo": "Humanoide (humano)",
+      "tamanho": "Médio",
+      "descricao": "A infantaria básica doutrinada dos exércitos da Supremacia Purista de Yuden, odiadores de não humanos.",
+      "iniciativa": 4,
+      "percepcao": 1,
+      "sentidos": "Visão normal",
+      "defesa": 20,
+      "pontos_de_vida": 20,
+      "fortitude": 10,
+      "reflexos": 4,
+      "vontade": 1,
+      "resistencias": {},
+      "imunidades": [],
+      "deslocamento": "6m (4q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Espada bastarda",
+          "ataque": "+9",
+          "dano": "1d10+9",
+          "critico": "19",
+          "tipo_dano": "corte"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Besta pesada",
+          "ataque": "+7",
+          "dano": "1d12+4",
+          "critico": "19",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Lutar em Formação",
+          "tipo": "Passiva",
+          "descricao": "Se o soldado estiver adjacente a um aliado que também possua este poder, recebe +2 em testes de ataque e Defesa."
+        },
+        {
+          "nome": "Ódio Puro",
+          "tipo": "Passiva",
+          "descricao": "Recebe +5 em testes de Vontade quando estiver seguindo ordens de um superior militar e +2 em rolagens de dano contra humanoides não humanos."
+        }
+      ],
+      "atributos": {
+        "for": 3,
+        "des": 1,
+        "con": 3,
+        "int": 0,
+        "sab": -1,
+        "car": 0
+      },
+      "pericias": [
+        "Guerra +3"
+      ],
+      "equipamento": [
+        "Besta pesada",
+        "escudo pesado",
+        "espada bastarda",
+        "meia armadura",
+        "virotes x10"
+      ],
+      "tesouro": "Metade"
+    },
+    {
+      "nome": "Gnoll Saqueador",
+      "nd": "1",
+      "tipo": "Humanoide (gnoll)",
+      "tamanho": "Médio",
+      "descricao": "Humanoides caçadores com cabeça de hiena que vagam pelos ermos de Arton espreitando caravanas.",
+      "iniciativa": 5,
+      "percepcao": 4,
+      "sentidos": "Faro, visão na penumbra",
+      "defesa": 15,
+      "pontos_de_vida": 15,
+      "fortitude": 7,
+      "reflexos": 7,
+      "vontade": 1,
+      "resistencias": {},
+      "imunidades": [],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Lança",
+          "ataque": "+10",
+          "dano": "1d6+4",
+          "critico": "x2",
+          "tipo_dano": "perfuração"
+        },
+        {
+          "arma": "Mordida",
+          "ataque": "+10",
+          "dano": "1d6+4",
+          "critico": "x2",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Arco curto",
+          "ataque": "+9",
+          "dano": "1d6+3",
+          "critico": "x3",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Mordida Voraz",
+          "tipo": "Passiva",
+          "descricao": "Quando faz um ataque de lança em seu turno, pode gastar uma ação livre para fazer um ataque adicional de mordida."
+        }
+      ],
+      "atributos": {
+        "for": 3,
+        "des": 2,
+        "con": 3,
+        "int": -2,
+        "sab": 1,
+        "car": -1
+      },
+      "pericias": [
+        "Sobrevivência +4"
+      ],
+      "equipamento": [
+        "Arco curto",
+        "flechas x20",
+        "lança",
+        "armadura de couro"
+      ],
+      "tesouro": "Metade"
+    },
+    {
+      "nome": "Zumbi",
+      "nd": "1",
+      "tipo": "Morto-vivo",
+      "tamanho": "Médio",
+      "descricao": "Cadáveres reanimados por magia profana que avançam com marcha implacável e ignoram ferimentos mortais.",
+      "iniciativa": -1,
+      "percepcao": 0,
+      "sentidos": "Visão no escuro",
+      "defesa": 12,
+      "pontos_de_vida": 28,
+      "fortitude": 8,
+      "reflexos": 1,
+      "vontade": 4,
+      "resistencias": {
+        "impacto": 5,
+        "corte": 5
+      },
+      "imunidades": [
+        "Imunidades de morto-vivo"
+      ],
+      "deslocamento": "6m (4q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Pancada",
+          "ataque": "+7",
+          "dano": "1d8+6",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Lento",
+          "tipo": "Passiva",
+          "descricao": "O zumbi só pode realizar uma ação padrão ou uma ação de movimento por rodada (nunca ambas)."
+        },
+        {
+          "nome": "Resistência Implacável",
+          "tipo": "Reação",
+          "descricao": "Quando o zumbi é reduzido a 0 PV, faz um teste de Fortitude (CD 10 + dano sofrido). Se passar, é reduzido a apenas 1 PV em vez de ser destruído."
+        }
+      ],
+      "atributos": {
+        "for": 4,
+        "des": -1,
+        "con": 3,
+        "int": null,
+        "sab": 0,
+        "car": -4
+      },
+      "pericias": [],
+      "equipamento": [],
+      "tesouro": "Nenhum"
+    },
+    {
+      "nome": "Troglodita Guerreiro",
+      "nd": "1",
+      "tipo": "Humanoide (troglodita)",
+      "tamanho": "Médio",
+      "descricao": "Homens-lagarto subterrâneos dotados de pele camaleônica e uma glândula fétida de cheiro nauseabundo.",
+      "iniciativa": 2,
+      "percepcao": 2,
+      "sentidos": "Visão no escuro",
+      "defesa": 16,
+      "pontos_de_vida": 24,
+      "fortitude": 7,
+      "reflexos": 4,
+      "vontade": 1,
+      "resistencias": {},
+      "imunidades": [],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Tacape com cravos",
+          "ataque": "+7",
+          "dano": "1d8+5",
+          "critico": "x2",
+          "tipo_dano": "impacto/perfuração"
+        },
+        {
+          "arma": "Mordida",
+          "ataque": "+7",
+          "dano": "1d6+5",
+          "critico": "x2",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Zarabatana",
+          "ataque": "+5",
+          "dano": "1d3+2 (mais veneno)",
+          "critico": "x2",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Mau Cheiro",
+          "tipo": "Ação Padrão",
+          "descricao": "Uma vez por cena, libera secreção oleosa fétida. Todas as criaturas vivas a até 3m devem passar em Fortitude CD 14 ou ficam enjoadas por 1d4 rodadas."
+        },
+        {
+          "nome": "Pele Camaleônica",
+          "tipo": "Passiva",
+          "descricao": "Recebe +5 em testes de Furtividade quando imóvel."
+        }
+      ],
+      "atributos": {
+        "for": 3,
+        "des": 1,
+        "con": 3,
+        "int": -1,
+        "sab": 0,
+        "car": -2
+      },
+      "pericias": [
+        "Furtividade +5",
+        "Sobrevivência +3"
+      ],
+      "equipamento": [
+        "Tacape com cravos",
+        "zarabatana",
+        "dardos venenosos x10",
+        "escudo de couro"
+      ],
+      "tesouro": "Metade"
+    },
+    {
+      "nome": "Cultista da Tormenta",
+      "nd": "1",
+      "tipo": "Humanoide (humano)",
+      "tamanho": "Médio",
+      "descricao": "Fanáticos corrompidos pela tempestade rubra que usam lâminas sacrificiais e preces alienígenas.",
+      "iniciativa": 2,
+      "percepcao": 2,
+      "sentidos": "Visão normal",
+      "defesa": 14,
+      "pontos_de_vida": 18,
+      "fortitude": 3,
+      "reflexos": 3,
+      "vontade": 6,
+      "resistencias": {},
+      "imunidades": [
+        "Imunidade a medo e efeitos mentais da Tormenta"
+      ],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Adaga cerimonial",
+          "ataque": "+5",
+          "dano": "1d4+2 mais 1d4 trevas",
+          "critico": "19",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Magias de Fanático",
+          "tipo": "Padrão",
+          "descricao": "Pode lançar Toque Chocante (com dano de trevas) e Sussurros Insanos (Vontade CD 14 evita)."
+        },
+        {
+          "nome": "Sacrifício Rubro",
+          "tipo": "Reação",
+          "descricao": "Ao morrer, seu corpo explode em ácido escarlate causando 2d6 de dano de ácido a criaturas adjacentes (Ref CD 13 reduz à metade)."
+        }
+      ],
+      "atributos": {
+        "for": 1,
+        "des": 1,
+        "con": 2,
+        "int": 1,
+        "sab": 2,
+        "car": 0
+      },
+      "pericias": [
+        "Misticismo +4",
+        "Religião +4"
+      ],
+      "equipamento": [
+        "Adaga cerimonial",
+        "vestes de cultista",
+        "símbolo profano da lefeu"
+      ],
+      "tesouro": "Metade"
+    },
+    {
+      "nome": "Gnoll Filibusteiro",
+      "nd": "2",
+      "tipo": "Humanoide (gnoll)",
+      "tamanho": "Médio",
+      "descricao": "Corsários gnolls armados com mosquetes e sabres curtos que atacam embarcações e assentamentos ribeirinhos.",
+      "iniciativa": 9,
+      "percepcao": 4,
+      "sentidos": "Faro, visão na penumbra",
+      "defesa": 19,
+      "pontos_de_vida": 60,
+      "fortitude": 7,
+      "reflexos": 11,
+      "vontade": 4,
+      "resistencias": {},
+      "imunidades": [],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Espada curta",
+          "ataque": "+11",
+          "dano": "1d6+4",
+          "critico": "19",
+          "tipo_dano": "perfuração"
+        },
+        {
+          "arma": "Mordida",
+          "ataque": "+11",
+          "dano": "1d6+4",
+          "critico": "x2",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Mosquete",
+          "ataque": "+12",
+          "dano": "2d8+9",
+          "critico": "19/x3",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Recarga Rápida",
+          "tipo": "Passiva",
+          "descricao": "Pode recarregar seu mosquete com uma ação de movimento em vez de ação padrão."
+        },
+        {
+          "nome": "Tiro Preciso",
+          "tipo": "Passiva",
+          "descricao": "Pode disparar contra alvos engajados em combate corpo a corpo sem sofrer penalidade de -5 no teste de ataque."
+        }
+      ],
+      "atributos": {
+        "for": 3,
+        "des": 4,
+        "con": 3,
+        "int": -1,
+        "sab": 2,
+        "car": -1
+      },
+      "pericias": [
+        "Acrobacia +8",
+        "Pontaria +10"
+      ],
+      "equipamento": [
+        "Balas x20",
+        "espada curta",
+        "mosquete",
+        "gibão de couro reforçado"
+      ],
+      "tesouro": "Padrão"
+    },
+    {
+      "nome": "Enxame Kobold",
+      "nd": "2",
+      "tipo": "Monstro (kobold, enxame)",
+      "tamanho": "Médio",
+      "descricao": "Uma horda desorganizada porém numerosa de kobolds empunhando adagas improvisadas, armadilhas e caixas perigosas.",
+      "iniciativa": 6,
+      "percepcao": 1,
+      "sentidos": "Visão no escuro",
+      "defesa": 17,
+      "pontos_de_vida": 60,
+      "fortitude": 7,
+      "reflexos": 13,
+      "vontade": 2,
+      "resistencias": {
+        "dano_armas": "Metade do dano de ataques com armas"
+      },
+      "imunidades": [
+        "Manobras de combate e efeitos de alvo único sem dano"
+      ],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Dano de Enxame",
+          "ataque": "Automático",
+          "dano": "2d6",
+          "critico": "—",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Caixa com Pregos",
+          "ataque": "Área curta (CD 16)",
+          "dano": "2d6",
+          "critico": "—",
+          "tipo_dano": "perfuração (e atordoa por 1 rodada)"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Enxame",
+          "tipo": "Passiva",
+          "descricao": "Pode ocupar o espaço de outra criatura. Sofre +50% de dano de efeitos de área. Estar dentro dele conta como condição ruim para lançar magias."
+        },
+        {
+          "nome": "Unidos Venceremos",
+          "tipo": "Passiva",
+          "descricao": "No início de cada rodada, novos kobolds juntam-se ao grupo: recupera 10 PV (até o teto de 100 PV) e soma +1 no dano para cada 10 PV atuais."
+        }
+      ],
+      "atributos": {
+        "for": 0,
+        "des": 3,
+        "con": 0,
+        "int": -1,
+        "sab": 0,
+        "car": -1
+      },
+      "pericias": [
+        "Ladinagem +6"
+      ],
+      "equipamento": [
+        "Tranqueiras kobolds",
+        "caixas com pregos x3"
+      ],
+      "tesouro": "Metade"
+    },
+    {
+      "nome": "Maníaco Lefou",
+      "nd": "2",
+      "tipo": "Humanoide (lefou)",
+      "tamanho": "Médio",
+      "descricao": "Meio-demônio da Tormenta enlouquecido por visões aberrantes que ataca com ferocidade desprovida de autopreservação.",
+      "iniciativa": 4,
+      "percepcao": 2,
+      "sentidos": "Visão no escuro",
+      "defesa": 18,
+      "pontos_de_vida": 25,
+      "fortitude": 12,
+      "reflexos": 7,
+      "vontade": 3,
+      "resistencias": {},
+      "imunidades": [],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Machado de guerra",
+          "ataque": "+16",
+          "dano": "1d12+15",
+          "critico": "x3",
+          "tipo_dano": "corte"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Frenesi Insano",
+          "tipo": "Passiva",
+          "descricao": "Sempre que causa ou sofre dano, recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena."
+        },
+        {
+          "nome": "Morfologia Aberrante",
+          "tipo": "Passiva",
+          "descricao": "Possui carapaça rubra e musculatura deformada, concedendo +2 na Defesa e aumento maciço de dano."
+        }
+      ],
+      "atributos": {
+        "for": 5,
+        "des": 1,
+        "con": 1,
+        "int": -1,
+        "sab": -1,
+        "car": -2
+      },
+      "pericias": [
+        "Intimidação +4"
+      ],
+      "equipamento": [
+        "Machado de guerra grande"
+      ],
+      "tesouro": "Metade"
+    },
+    {
+      "nome": "Esqueleto Guardião",
+      "nd": "2",
+      "tipo": "Morto-vivo",
+      "tamanho": "Médio",
+      "descricao": "Ossadas animadas preservadas em masmorras antigas que manuseiam escudos e espadas com frieza mecânica.",
+      "iniciativa": 7,
+      "percepcao": 3,
+      "sentidos": "Visão no escuro",
+      "defesa": 19,
+      "pontos_de_vida": 14,
+      "fortitude": 3,
+      "reflexos": 7,
+      "vontade": 12,
+      "resistencias": {
+        "corte": 5,
+        "frio": 5,
+        "perfuracao": 5
+      },
+      "imunidades": [
+        "Imunidades de morto-vivo"
+      ],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Espada longa",
+          "ataque": "+14",
+          "dano": "2d8+12",
+          "critico": "19",
+          "tipo_dano": "corte"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Guarda Silenciosa",
+          "tipo": "Passiva",
+          "descricao": "O esqueleto não respira, dorme ou emite ruídos até ser ativado por intrusos em seu território de guarda."
+        }
+      ],
+      "atributos": {
+        "for": 5,
+        "des": 3,
+        "con": 0,
+        "int": null,
+        "sab": 0,
+        "car": -5
+      },
+      "pericias": [],
+      "equipamento": [
+        "Escudo pesado",
+        "espada longa envelhecida"
+      ],
+      "tesouro": "Nenhum"
+    },
+    {
+      "nome": "Oxxdon (Monstro da Ferrugem)",
+      "nd": "2",
+      "tipo": "Monstro",
+      "tamanho": "Médio",
+      "descricao": "Criatura insectoide criada por Megalokk movida pela fome voraz de consumir qualquer liga metálica.",
+      "iniciativa": 7,
+      "percepcao": 4,
+      "sentidos": "Faro apurado para metais, visão no escuro",
+      "defesa": 20,
+      "pontos_de_vida": 72,
+      "fortitude": 7,
+      "reflexos": 9,
+      "vontade": 4,
+      "resistencias": {},
+      "imunidades": [],
+      "deslocamento": "12m (8q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Antena",
+          "ataque": "+12",
+          "dano": "Ferrugem",
+          "critico": "—",
+          "tipo_dano": "especial"
+        },
+        {
+          "arma": "Mordida",
+          "ataque": "+12",
+          "dano": "1d8+4",
+          "critico": "x2",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Ferrugem",
+          "tipo": "Passiva / Reação",
+          "descricao": "A antena destrói objetos de metal atingidos instantaneamente. Armas de metal que atinjam o oxxdon também enferrujam e se esfacelam (itens mágicos têm direito a teste de Fortitude CD 17 para evitar). Construtos de metal sofrem fadiga cumulativa até a paralisia."
+        }
+      ],
+      "atributos": {
+        "for": 0,
+        "des": 4,
+        "con": 2,
+        "int": -4,
+        "sab": 1,
+        "car": -1
+      },
+      "pericias": [
+        "Acrobacia +7",
+        "Furtividade +7"
+      ],
+      "equipamento": [],
+      "tesouro": "Nenhum"
+    },
+    {
+      "nome": "Minotauro Legionário",
+      "nd": "2",
+      "tipo": "Humanoide (minotauro)",
+      "tamanho": "Médio",
+      "descricao": "Guerreiros disciplinados do Império de Tauron que marcham sob código estrito de honra, força e ferro.",
+      "iniciativa": 4,
+      "percepcao": 3,
+      "sentidos": "Faro, visão na penumbra",
+      "defesa": 19,
+      "pontos_de_vida": 38,
+      "fortitude": 9,
+      "reflexos": 4,
+      "vontade": 5,
+      "resistencias": {},
+      "imunidades": [],
+      "deslocamento": "6m (4q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Gládio",
+          "ataque": "+10",
+          "dano": "1d8+6",
+          "critico": "19",
+          "tipo_dano": "perfuração"
+        },
+        {
+          "arma": "Chifres",
+          "ataque": "+10",
+          "dano": "1d6+6",
+          "critico": "x2",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Pilar / Pilum",
+          "ataque": "+6",
+          "dano": "1d6+4",
+          "critico": "x2",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Falange Romana",
+          "tipo": "Passiva",
+          "descricao": "Recebe +1 na Defesa e em testes de resistência para cada minotauro ou legionário adjacente (máximo +4)."
+        },
+        {
+          "nome": "Medo de Altura",
+          "tipo": "Fraqueza",
+          "descricao": "Se estiver adjacente a um despenhadeiro ou borda elevada acima de 3m, fica abalado (-2 em testes)."
+        }
+      ],
+      "atributos": {
+        "for": 4,
+        "des": 1,
+        "con": 3,
+        "int": 0,
+        "sab": 1,
+        "car": 0
+      },
+      "pericias": [
+        "Atletismo +7",
+        "Guerra +4"
+      ],
+      "equipamento": [
+        "Escudo de legionário (scutum)",
+        "gládio",
+        "pila x2",
+        "cota de malha"
+      ],
+      "tesouro": "Padrão"
+    },
+    {
+      "nome": "Sargento-mor Purista",
+      "nd": "3",
+      "tipo": "Humanoide (humano)",
+      "tamanho": "Médio",
+      "descricao": "Oficiais veteranos da Supremacia que coordenam as falanges e esmagam formações inimigas com golpes impiedosos.",
+      "iniciativa": 4,
+      "percepcao": 3,
+      "sentidos": "Visão normal",
+      "defesa": 24,
+      "pontos_de_vida": 105,
+      "fortitude": 14,
+      "reflexos": 9,
+      "vontade": 5,
+      "resistencias": {},
+      "imunidades": [],
+      "deslocamento": "6m (4q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Espada bastarda",
+          "ataque": "+14",
+          "dano": "1d12+15",
+          "critico": "19",
+          "tipo_dano": "corte"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Besta pesada",
+          "ataque": "+12",
+          "dano": "1d12+10",
+          "critico": "19",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Lutar em Formação",
+          "tipo": "Passiva",
+          "descricao": "Se estiver adjacente a um aliado com este poder, recebe +2 em testes de ataque e Defesa."
+        },
+        {
+          "nome": "Varrer",
+          "tipo": "Ação Livre",
+          "descricao": "Uma vez por rodada, quando reduz os PV de um alvo a 0 ou menos, faz um ataque corpo a corpo adicional contra outra criatura adjacente."
+        },
+        {
+          "nome": "Ódio Puro",
+          "tipo": "Passiva",
+          "descricao": "Recebe +5 em Vontade sob ordens de um oficial superior e +2 no dano contra criaturas não humanas."
+        }
+      ],
+      "atributos": {
+        "for": 4,
+        "des": 1,
+        "con": 4,
+        "int": 0,
+        "sab": 0,
+        "car": 0
+      },
+      "pericias": [
+        "Guerra +6",
+        "Intimidação +5"
+      ],
+      "equipamento": [
+        "Armadura completa",
+        "besta pesada",
+        "escudo pesado",
+        "espada bastarda aumentada certeira",
+        "virotes x20"
+      ],
+      "tesouro": "Padrão"
+    },
+    {
+      "nome": "Ogro Brutamontes",
+      "nd": "3",
+      "tipo": "Humanoide (gigante)",
+      "tamanho": "Grande",
+      "descricao": "Colossos truculentos de músculos e gordura que esmagam qualquer presa com clavas feitas de troncos inteiros.",
+      "iniciativa": 2,
+      "percepcao": 2,
+      "sentidos": "Visão na penumbra",
+      "defesa": 17,
+      "pontos_de_vida": 75,
+      "fortitude": 11,
+      "reflexos": 4,
+      "vontade": 2,
+      "resistencias": {},
+      "imunidades": [],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Clava grande",
+          "ataque": "+13",
+          "dano": "2d8+12",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Pedregulho arremessado",
+          "ataque": "+9",
+          "dano": "2d6+8",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Golpe Demolidor",
+          "tipo": "Ação Padrão",
+          "descricao": "Desfere um golpe violento no chão; criaturas adjacentes devem passar em Reflexos CD 16 ou caem no chão e sofrem 1d8 de dano."
+        },
+        {
+          "nome": "Alcance Natural",
+          "tipo": "Passiva",
+          "descricao": "Possui alcance corpo a corpo de 3m (2 quadrados)."
+        }
+      ],
+      "atributos": {
+        "for": 6,
+        "des": -1,
+        "con": 4,
+        "int": -3,
+        "sab": 0,
+        "car": -2
+      },
+      "pericias": [
+        "Atletismo +9",
+        "Intimidação +6"
+      ],
+      "equipamento": [
+        "Clava grande",
+        "gibão de peles rústicas",
+        "pedregulhos x3"
+      ],
+      "tesouro": "Padrão"
+    },
+    {
+      "nome": "Aparição (Sombra)",
+      "nd": "3",
+      "tipo": "Morto-vivo (espírito)",
+      "tamanho": "Médio",
+      "descricao": "Silhuetas incorpóreas que deslizam pelas paredes e drenam a própria essência física dos vivos com seu toque gélido.",
+      "iniciativa": 8,
+      "percepcao": 5,
+      "sentidos": "Visão no escuro",
+      "defesa": 18,
+      "pontos_de_vida": 36,
+      "fortitude": 4,
+      "reflexos": 9,
+      "vontade": 9,
+      "resistencias": {
+        "dano": "Metade do dano de ataques físicos mundanos"
+      },
+      "imunidades": [
+        "Imunidades de morto-vivo",
+        "imunidade a manobras físicas e paralisia"
+      ],
+      "deslocamento": "Voo 9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Toque Sombrio",
+          "ataque": "+10",
+          "dano": "1d8+3 frio mais Dreno de Força",
+          "critico": "x2",
+          "tipo_dano": "frio/trevas"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Incorpóreo",
+          "tipo": "Passiva",
+          "descricao": "Pode atravessar objetos sólidos e outras criaturas livremente. Não pode ser agarrada ou derrubada."
+        },
+        {
+          "nome": "Dreno de Força",
+          "tipo": "Passiva",
+          "descricao": "Um ser vivo que sofra dano do toque sombrio perde 1d4 pontos temporários de Força (Fortitude CD 16 evita). Se a Força chegar a 0, a vítima morre."
+        }
+      ],
+      "atributos": {
+        "for": null,
+        "des": 4,
+        "con": 1,
+        "int": 0,
+        "sab": 2,
+        "car": 2
+      },
+      "pericias": [
+        "Furtividade +11"
+      ],
+      "equipamento": [],
+      "tesouro": "Nenhum"
+    },
+    {
+      "nome": "Enxame de Armas",
+      "nd": "4",
+      "tipo": "Construto",
+      "tamanho": "Grande",
+      "descricao": "Vórtice letal de espadas, lanças e machados encantados que flutuam em turbilhão cortando tudo à sua volta.",
+      "iniciativa": 6,
+      "percepcao": 4,
+      "sentidos": "Percepção às cegas 18m",
+      "defesa": 22,
+      "pontos_de_vida": 140,
+      "fortitude": 15,
+      "reflexos": 10,
+      "vontade": 5,
+      "resistencias": {
+        "rd": 5,
+        "dano_armas": "Metade do dano de ataques com armas"
+      },
+      "imunidades": [
+        "Imunidades de construto",
+        "manobras de combate"
+      ],
+      "deslocamento": "Voo 9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Vórtice de Lâminas",
+          "ataque": "Automático",
+          "dano": "1d10 corte + 1d6 perfuração + 1d8 impacto",
+          "critico": "—",
+          "tipo_dano": "misto"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Enxame",
+          "tipo": "Passiva",
+          "descricao": "Ocupa o espaço de criaturas e causa seu dano no fim do seu turno automaticamente. Sofre +50% de dano de efeitos em área."
+        },
+        {
+          "nome": "Aparar",
+          "tipo": "Reação",
+          "descricao": "Uma vez por rodada, quando alvo de ataque corpo a corpo, faz um teste de ataque (+16) e subtrai o resultado do dano sofrido."
+        }
+      ],
+      "atributos": {
+        "for": 4,
+        "des": 2,
+        "con": 2,
+        "int": null,
+        "sab": 0,
+        "car": -5
+      },
+      "pericias": [],
+      "equipamento": [
+        "Centenas de armas forjadas"
+      ],
+      "tesouro": "Dobro (somente armas)"
+    },
+    {
+      "nome": "Tropa de Mortos",
+      "nd": "4",
+      "tipo": "Morto-vivo (bando)",
+      "tamanho": "Grande",
+      "descricao": "Um pelotão completo de guerreiros esqueléticos marchando em bloco cerrado erguendo muralhas de escudos e espadas.",
+      "iniciativa": 9,
+      "percepcao": 5,
+      "sentidos": "Visão no escuro",
+      "defesa": 24,
+      "pontos_de_vida": 40,
+      "fortitude": 6,
+      "reflexos": 11,
+      "vontade": 16,
+      "resistencias": {
+        "corte": 5,
+        "frio": 5,
+        "perfuracao": 5
+      },
+      "imunidades": [
+        "Imunidades de morto-vivo",
+        "manobras e efeitos de alvo único sem dano"
+      ],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Espada longa x2 (Ataque de Bando)",
+          "ataque": "+20",
+          "dano": "4d8+18",
+          "critico": "19",
+          "tipo_dano": "corte"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Bando",
+          "tipo": "Passiva",
+          "descricao": "Se o ataque exceder a Defesa por 10 ou mais, causa dano dobrado. Se errar, ainda causa metade do dano. Sofre +50% de dano por efeitos de área."
+        },
+        {
+          "nome": "Abertura para Trespassar",
+          "tipo": "Passiva",
+          "descricao": "Personagens com o poder Trespassar que acertem a tropa podem realizar um ataque adicional por turno."
+        }
+      ],
+      "atributos": {
+        "for": 5,
+        "des": 3,
+        "con": 0,
+        "int": null,
+        "sab": 0,
+        "car": -5
+      },
+      "pericias": [],
+      "equipamento": [
+        "Escudos pesados múltiplos",
+        "espadas longas x20"
+      ],
+      "tesouro": "Nenhum"
+    },
+    {
+      "nome": "Basilisco",
+      "nd": "4",
+      "tipo": "Monstro",
+      "tamanho": "Médio",
+      "descricao": "Réptil de oito patas cujo olhar petrifica os desavisados e cujas garras rasgam carapaças com facilidade.",
+      "iniciativa": 5,
+      "percepcao": 6,
+      "sentidos": "Visão no escuro, faro",
+      "defesa": 21,
+      "pontos_de_vida": 90,
+      "fortitude": 12,
+      "reflexos": 8,
+      "vontade": 5,
+      "resistencias": {},
+      "imunidades": [
+        "Imunidade a petrificação"
+      ],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida",
+          "ataque": "+14",
+          "dano": "2d8+8",
+          "critico": "x2",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Olhar Petrificante",
+          "tipo": "Ação Padrão / Passiva",
+          "descricao": "Criaturas a até 9m que olhem para o basilisco devem passar em Fortitude CD 18 ou ficam lentas; falha por 5 ou mais ou uma segunda falha transforma a vítima permanentemente em estátua de pedra."
+        }
+      ],
+      "atributos": {
+        "for": 4,
+        "des": 1,
+        "con": 4,
+        "int": -3,
+        "sab": 2,
+        "car": -1
+      },
+      "pericias": [
+        "Sobrevivência +6"
+      ],
+      "equipamento": [],
+      "tesouro": "Padrão"
+    },
+    {
+      "nome": "Inumano Combatente",
+      "nd": "5",
+      "tipo": "Morto-vivo",
+      "tamanho": "Médio",
+      "descricao": "Guerreiro nórdico sepulcral reanimado pelo frio profano que rouba a força vital dos vivos com golpes gélidos.",
+      "iniciativa": 7,
+      "percepcao": 6,
+      "sentidos": "Visão no escuro",
+      "defesa": 26,
+      "pontos_de_vida": 48,
+      "fortitude": 17,
+      "reflexos": 12,
+      "vontade": 7,
+      "resistencias": {},
+      "imunidades": [
+        "Imunidades de morto-vivo",
+        "imunidade a frio"
+      ],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Espada longa x2",
+          "ataque": "+24",
+          "dano": "2d8+9 mais 2d12 trevas",
+          "critico": "19",
+          "tipo_dano": "corte/trevas"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Azagaia",
+          "ataque": "+24",
+          "dano": "2d6+9 mais 2d12 trevas",
+          "critico": "x2",
+          "tipo_dano": "perfuração/trevas"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Drenar Energia",
+          "tipo": "Passiva",
+          "descricao": "Criatura viva que sofra dano de trevas do inumano sofre -1 cumulativo em testes de perícia (Fortitude CD 22 evita). Se as penalidades acumuladas igualarem o nível da vítima, ela morre e ergue-se como um novo inumano."
+        }
+      ],
+      "atributos": {
+        "for": 3,
+        "des": 2,
+        "con": 1,
+        "int": 0,
+        "sab": 1,
+        "car": -1
+      },
+      "pericias": [
+        "Atletismo +8",
+        "Furtividade +4",
+        "Guerra +5",
+        "Intimidação +6"
+      ],
+      "equipamento": [
+        "Azagaias x3",
+        "escudo pesado",
+        "espada longa",
+        "gibão de peles"
+      ],
+      "tesouro": "Metade"
+    },
+    {
+      "nome": "Manticora",
+      "nd": "5",
+      "tipo": "Monstro",
+      "tamanho": "Grande",
+      "descricao": "Quimera predatória alada com corpo de leão, asas coriáceas de morcego e uma cauda repleta de espinhos pontiagudos com peçonha mortal.",
+      "iniciativa": 8,
+      "percepcao": 7,
+      "sentidos": "Faro, visão no escuro",
+      "defesa": 23,
+      "pontos_de_vida": 120,
+      "fortitude": 14,
+      "reflexos": 12,
+      "vontade": 6,
+      "resistencias": {},
+      "imunidades": [
+        "Imunidade a veneno"
+      ],
+      "deslocamento": "12m (8q), voo 15m (10q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida",
+          "ataque": "+17",
+          "dano": "2d8+10",
+          "critico": "x2",
+          "tipo_dano": "perfuração"
+        },
+        {
+          "arma": "Garras x2",
+          "ataque": "+17",
+          "dano": "1d8+10",
+          "critico": "x2",
+          "tipo_dano": "corte"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Salva de Espinhos (Cauda)",
+          "ataque": "+15",
+          "dano": "3d6+6 mais veneno",
+          "critico": "19",
+          "tipo_dano": "perfuração"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Veneno de Manticora",
+          "tipo": "Passiva",
+          "descricao": "Atingidos pelos espinhos sofrem 2d8 de veneno por rodada durante 3 rodadas (Fortitude CD 19 reduz à metade e encerra o efeito)."
+        },
+        {
+          "nome": "Bote Aéreo",
+          "tipo": "Ação Completa",
+          "descricao": "Se estiver voando e fizer investida contra um alvo, pode atacar com a mordida e as duas garras simultaneamente."
+        }
+      ],
+      "atributos": {
+        "for": 5,
+        "des": 3,
+        "con": 4,
+        "int": -2,
+        "sab": 2,
+        "car": -1
+      },
+      "pericias": [
+        "Acrobacia +8",
+        "Sobrevivência +7"
+      ],
+      "equipamento": [],
+      "tesouro": "Padrão"
+    },
+    {
+      "nome": "Chasqueador Lefeu",
+      "nd": "5",
+      "tipo": "Monstro (lefeu)",
+      "tamanho": "Médio",
+      "descricao": "Caçador aberrante da tempestade rubra com carapaça quitinosa vermelha espelhada e foices ósseas que vibram em frequência ensurdecedora.",
+      "iniciativa": 11,
+      "percepcao": 8,
+      "sentidos": "Percepção às cegas 18m, visão no escuro",
+      "defesa": 25,
+      "pontos_de_vida": 110,
+      "fortitude": 15,
+      "reflexos": 14,
+      "vontade": 9,
+      "resistencias": {
+        "rd": 5,
+        "ácido": "Imune"
+      },
+      "imunidades": [
+        "Imunidade a acertos críticos, atordoamento, metamorfose, paralisia, sono e veneno"
+      ],
+      "deslocamento": "15m (10q), escalada 12m (8q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Foices Quitinosas x2",
+          "ataque": "+18",
+          "dano": "2d8+9",
+          "critico": "19/x3",
+          "tipo_dano": "corte/ácido"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Esporão de Matéria Vermelha",
+          "ataque": "+16",
+          "dano": "2d6+6 mais corrosão",
+          "critico": "x3",
+          "tipo_dano": "ácido"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Insanidade da Tormenta",
+          "tipo": "Aura",
+          "descricao": "Criaturas que iniciem o turno a até 9m do lefeu devem passar em Vontade CD 18 ou sofrem 1d6 de dano psíquico e ficam abaladas por 1 rodada."
+        },
+        {
+          "nome": "Bote Assassino",
+          "tipo": "Ação Completa",
+          "descricao": "Move-se até o dobro do deslocamento e desfere ambos os ataques de foice com +2 na rolagem de ataque."
+        }
+      ],
+      "atributos": {
+        "for": 4,
+        "des": 5,
+        "con": 4,
+        "int": 0,
+        "sab": 2,
+        "car": -3
+      },
+      "pericias": [
+        "Acrobacia +12",
+        "Furtividade +12"
+      ],
+      "equipamento": [],
+      "tesouro": "Nenhum (exceto matéria vermelha)"
+    }
+  ]
+}

@@ -1,0 +1,1513 @@
+{
+  "categoria": "Ameaças de Arton - ND 11 ao ND 15",
+  "total_criaturas": 20,
+  "criaturas": [
+    {
+      "nome": "Dragão Azul Adulto",
+      "nd": "11",
+      "tipo": "Monstro (dragão)",
+      "tamanho": "Enorme",
+      "descricao": "Monarcas dos desertos e planícies áridas dos Ermos Púrpuras, dragões azuis são estrategistas pacientes e calculistas que manipulam relâmpagos e tempestades de areia.",
+      "iniciativa": 14,
+      "percepcao": 17,
+      "sentidos": "Faro, percepção às cegas 18m, visão no escuro",
+      "defesa": 37,
+      "pontos_de_vida": 440,
+      "fortitude": 23,
+      "reflexos": 16,
+      "vontade": 19,
+      "resistencias": {
+        "dano": 10
+      },
+      "imunidades": [
+        "Eletricidade",
+        "paralisia",
+        "sono"
+      ],
+      "deslocamento": "12m (8q), voo 24m (16q), escavação 9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida",
+          "ataque": "+28",
+          "dano": "3d8+16",
+          "critico": "19",
+          "tipo_dano": "perfuração mais 2d8 eletricidade"
+        },
+        {
+          "arma": "Garras x2",
+          "ataque": "+28",
+          "dano": "2d6+16",
+          "critico": "x2",
+          "tipo_dano": "corte"
+        },
+        {
+          "arma": "Asas x2",
+          "ataque": "+26",
+          "dano": "1d8+16",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Sopro Elétrico (Padrão)",
+          "tipo": "Ativa",
+          "descricao": "Dispara uma linha de 30m de relâmpagos trovejantes que causa 12d10 pontos de dano de eletricidade (Reflexos CD 27 reduz à metade). Recarga 1d4 rodadas."
+        },
+        {
+          "nome": "Presença Aterradora",
+          "tipo": "Passiva",
+          "descricao": "No início do turno do dragão, qualquer inimigo em alcance médio deve passar num teste de Vontade CD 25 ou fica abalado por 1 minuto. Se falhar por 5 ou mais, fica apavorado por 1d4 rodadas."
+        },
+        {
+          "nome": "Tempestade de Poeira (Movimento)",
+          "tipo": "Ativa",
+          "descricao": "Bate suas asas contra o solo arenoso, levantando uma nuvem de poeira de 9m de raio. Criaturas na área ficam cegas até o fim da rodada (Fort CD 25 evita) e recebem camuflagem total."
+        }
+      ],
+      "atributos": {
+        "for": 9,
+        "des": 2,
+        "con": 7,
+        "int": 4,
+        "sab": 5,
+        "car": 4
+      },
+      "pericias": [
+        "Guerra +17",
+        "Enganação +17",
+        "Furtividade +10",
+        "Intimidação +17"
+      ],
+      "equipamento": [],
+      "tesouro": "Dobro"
+    },
+    {
+      "nome": "Aparição Soberana (Espectro Ancião)",
+      "nd": "11",
+      "tipo": "Morto-vivo",
+      "tamanho": "Médio",
+      "descricao": "Almas corrompidas e ancestrais ligadas a massacres e traições épicas. Surgem como vultos translúcidos coroados por trevas condensadas e olhos em brasas etéreas.",
+      "iniciativa": 19,
+      "percepcao": 18,
+      "sentidos": "Visão no escuro, percepção às cegas 18m",
+      "defesa": 35,
+      "pontos_de_vida": 310,
+      "fortitude": 18,
+      "reflexos": 22,
+      "vontade": 23,
+      "resistencias": {
+        "dano": 10
+      },
+      "imunidades": [
+        "Acertos críticos",
+        "dano de frio",
+        "efeitos corporais",
+        "paralisia",
+        "sono",
+        "veneno"
+      ],
+      "deslocamento": "Voo 15m (10q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Toque Espectral x2",
+          "ataque": "+27",
+          "dano": "3d10+14",
+          "critico": "19",
+          "tipo_dano": "trevas"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Incorpóreo",
+          "tipo": "Passiva",
+          "descricao": "A aparição só pode ser atingida por armas mágicas ou efeitos mágicos (sofrendo apenas metade do dano de fontes mágicas corpóreas). Pode atravessar paredes e objetos sólidos."
+        },
+        {
+          "nome": "Dreno de Alma",
+          "tipo": "Passiva",
+          "descricao": "Sempre que causa dano com o toque espectral, o alvo perde 2d4 PM e a aparição recupera PV iguais ao dobro dos PM drenados. Se o alvo ficar com 0 PM, cai inconsciente."
+        },
+        {
+          "nome": "Lamento Fúnebre (Padrão)",
+          "tipo": "Ativa",
+          "descricao": "Uma vez por combate, emite um grito estarrecedor em alcance curto. Todas as criaturas vivas sofrem 10d8 pontos de dano psíquico e ficam atordoadas por 1 rodada (Vontade CD 26 reduz o dano à metade e anula o atordoamento)."
+        }
+      ],
+      "atributos": {
+        "for": -5,
+        "des": 8,
+        "con": 0,
+        "int": 3,
+        "sab": 5,
+        "car": 6
+      },
+      "pericias": [
+        "Furtividade +25",
+        "Intimidação +23",
+        "Misticismo +18"
+      ],
+      "equipamento": [],
+      "tesouro": "Nenhum"
+    },
+    {
+      "nome": "Gigante da Tempestade",
+      "nd": "11",
+      "tipo": "Humanoide (gigante)",
+      "tamanho": "Enorme",
+      "descricao": "Gigantes nobres e reclusos que habitam picos inacessíveis das montanhas ou ilhas flutuantes. Dominam os poderes do trovão e da adivinhação cósmica.",
+      "iniciativa": 13,
+      "percepcao": 19,
+      "sentidos": "Visão na penumbra",
+      "defesa": 34,
+      "pontos_de_vida": 460,
+      "fortitude": 24,
+      "reflexos": 15,
+      "vontade": 20,
+      "resistencias": {
+        "eletricidade": 20,
+        "som": 20
+      },
+      "imunidades": [],
+      "deslocamento": "15m (10q), natação 12m (8q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Montante Tempestuoso",
+          "ataque": "+29",
+          "dano": "4d6+22",
+          "critico": "19",
+          "tipo_dano": "corte mais 2d6 eletricidade"
+        },
+        {
+          "arma": "Pancada",
+          "ataque": "+27",
+          "dano": "2d8+18",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Relâmpago Arremessado",
+          "ataque": "+25",
+          "dano": "8d8+12",
+          "critico": "x3",
+          "tipo_dano": "eletricidade"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Fúria do Trovão (Reação)",
+          "tipo": "Ativa",
+          "descricao": "Quando sofre um ataque crítico, revida instantaneamente com uma descarga elétrica de 6d6 de dano de choque e derruba o agressor (Reflexos CD 26 evita a queda)."
+        },
+        {
+          "nome": "Convocar Relâmpagos (Padrão)",
+          "tipo": "Ativa",
+          "descricao": "Dispara 3 raios em criaturas diferentes dentro de alcance longo. Cada alvo sofre 6d10 de eletricidade e impacto (Reflexos CD 26 reduz à metade)."
+        }
+      ],
+      "atributos": {
+        "for": 11,
+        "des": 2,
+        "con": 8,
+        "int": 3,
+        "sab": 6,
+        "car": 4
+      },
+      "pericias": [
+        "Atletismo +23",
+        "Misticismo +17",
+        "Guerra +18"
+      ],
+      "equipamento": [
+        "Montante colossal de aço-rubi tempestuoso",
+        "peitoral de placas ornado"
+      ],
+      "tesouro": "Padrão"
+    },
+    {
+      "nome": "Senhor das Múmias (Sacerdote da Morte)",
+      "nd": "11",
+      "tipo": "Morto-vivo",
+      "tamanho": "Médio",
+      "descricao": "Antigos faraós ou grão-sacerdotes mumificados erguidos em Aslothia ou no Deserto da Perdição com poder divino absoluto concedido por Tenebra e deuses da escuridão.",
+      "iniciativa": 11,
+      "percepcao": 20,
+      "sentidos": "Visão no escuro",
+      "defesa": 36,
+      "pontos_de_vida": 380,
+      "fortitude": 22,
+      "reflexos": 14,
+      "vontade": 25,
+      "resistencias": {
+        "corte, perfuração e impacto": 10
+      },
+      "imunidades": [
+        "Acertos críticos",
+        "efeitos corporais",
+        "paralisia",
+        "sono",
+        "veneno"
+      ],
+      "deslocamento": "6m (4q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Toque Putrefato",
+          "ataque": "+26",
+          "dano": "2d10+14",
+          "critico": "x2",
+          "tipo_dano": "impacto mais podridão da múmia e trevas"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Podridão da Múmia Superior",
+          "tipo": "Passiva",
+          "descricao": "Qualquer criatura atingida pelo toque deve passar em Fortitude CD 27 ou contrai a podridão da múmia (perde 2d6 PV e 1d4 Con por dia; cura mágica requer teste prévio de Misticismo CD 27)."
+        },
+        {
+          "nome": "Olhar do Pavor Desértico (Livre)",
+          "tipo": "Ativa",
+          "descricao": "Criaturas em alcance curto que olhem para a múmia devem passar em Vontade CD 27 ou ficam paralisadas por 1d4 rodadas de terror absoluto."
+        },
+        {
+          "nome": "Magias Divinas Profanas",
+          "tipo": "Ativa",
+          "descricao": "Lança como conjurador de 11º nível: Coluna de Chamas (CD 27, 8d6 fogo e trevas), Profanação Máxima e Praga de Escaravelhos (enxame summoned)."
+        }
+      ],
+      "atributos": {
+        "for": 6,
+        "des": 1,
+        "con": 0,
+        "int": 3,
+        "sab": 8,
+        "car": 5
+      },
+      "pericias": [
+        "Misticismo +22",
+        "Religião +24",
+        "Intimidação +21"
+      ],
+      "equipamento": [
+        "Faixas embalsamadas sagradas",
+        "cetro ritualístico profano"
+      ],
+      "tesouro": "Dobro"
+    },
+    {
+      "nome": "Dragão Verde Adulto",
+      "nd": "12",
+      "tipo": "Monstro (dragão)",
+      "tamanho": "Enorme",
+      "descricao": "Mestres da dissimulação, intriga e crueldade silvestre, os dragões verdes reinam sobre florestas antigas e pântanos profundos como a Floresta de Tollon ou Sambúrdia.",
+      "iniciativa": 17,
+      "percepcao": 20,
+      "sentidos": "Faro, percepção às cegas 18m, visão no escuro",
+      "defesa": 39,
+      "pontos_de_vida": 490,
+      "fortitude": 25,
+      "reflexos": 18,
+      "vontade": 21,
+      "resistencias": {
+        "dano": 10
+      },
+      "imunidades": [
+        "Paralisia",
+        "sono",
+        "veneno"
+      ],
+      "deslocamento": "12m (8q), natação 12m (8q), voo 24m (16q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida",
+          "ataque": "+30",
+          "dano": "3d8+18",
+          "critico": "19",
+          "tipo_dano": "perfuração mais veneno virulento"
+        },
+        {
+          "arma": "Garras x2",
+          "ataque": "+30",
+          "dano": "2d6+18",
+          "critico": "x2",
+          "tipo_dano": "corte"
+        },
+        {
+          "arma": "Cauda",
+          "ataque": "+28",
+          "dano": "2d8+18",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Sopro de Gás Clorídrico Venenoso (Padrão)",
+          "tipo": "Ativa",
+          "descricao": "Cone de 18m de gás clorídrico tóxico que causa 14d8 pontos de dano de veneno/ácido e deixa os alvos envenenados e cegos por 1d4 rodadas (Reflexos CD 29 reduz à metade e anula cegueira). Recarga 1d4 rodadas."
+        },
+        {
+          "nome": "Manipulação Mentiroso Nato",
+          "tipo": "Passiva",
+          "descricao": "Recebe +5 em testes de Enganação e Intuição e pode conjurar Sugestão e Névoa sem gastar PM."
+        },
+        {
+          "nome": "Presença Aterradora",
+          "tipo": "Passiva",
+          "descricao": "Vontade CD 27 ou fica abalado por 1 minuto (se falhar por 5+, apavorado)."
+        }
+      ],
+      "atributos": {
+        "for": 9,
+        "des": 4,
+        "con": 8,
+        "int": 6,
+        "sab": 5,
+        "car": 5
+      },
+      "pericias": [
+        "Enganação +24",
+        "Furtividade +18",
+        "Intuição +22",
+        "Misticismo +20"
+      ],
+      "equipamento": [],
+      "tesouro": "Dobro"
+    },
+    {
+      "nome": "Golem de Adamante",
+      "nd": "12",
+      "tipo": "Construto",
+      "tamanho": "Grande",
+      "descricao": "Uma fortaleza bípede forjada no metal mais resistente de Arton. Projetado por arquimagos para proteger cofres planos ou aniquilar invasores com peso descomunal.",
+      "iniciativa": 8,
+      "percepcao": 12,
+      "sentidos": "Percepção às cegas 18m, visão no escuro",
+      "defesa": 42,
+      "pontos_de_vida": 420,
+      "fortitude": 27,
+      "reflexos": 12,
+      "vontade": 16,
+      "resistencias": {
+        "dano": 20
+      },
+      "imunidades": [
+        "Acertos críticos",
+        "dano de energia",
+        "efeitos corporais",
+        "magia",
+        "paralisia",
+        "sono",
+        "veneno"
+      ],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Pancada Esmagadora x2",
+          "ataque": "+31",
+          "dano": "3d10+22",
+          "critico": "19",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Imunidade à Magia Inquebrável",
+          "tipo": "Passiva",
+          "descricao": "O golem de adamante é imune a qualquer magia que permita resistência, exceto magias com o descritor eletricidade (que apenas o deixam lento por 1 rodada) ou cura (que não afetam construtos)."
+        },
+        {
+          "nome": "Impacto Sísmico (Padrão)",
+          "tipo": "Ativa",
+          "descricao": "Bate os punhos no solo provocando um terremoto localizado em cone de 9m. Criaturas na área sofrem 8d10 de impacto e são derrubadas (Reflexos CD 28 reduz à metade e evita a queda)."
+        },
+        {
+          "nome": "Ruptura de Blindagem",
+          "tipo": "Passiva",
+          "descricao": "Ataques do golem ignoram qualquer Redução de Dano (RD) de até 15 pontos de alvos materiais e rompem escudos instantaneamente."
+        }
+      ],
+      "atributos": {
+        "for": 12,
+        "des": 0,
+        "con": 0,
+        "int": -5,
+        "sab": 0,
+        "car": -5
+      },
+      "pericias": [
+        "Atletismo +26"
+      ],
+      "equipamento": [],
+      "tesouro": "Nenhum"
+    },
+    {
+      "nome": "Verme da Tormenta Titânico (Utrigosh)",
+      "nd": "12",
+      "tipo": "Monstro (lefeu)",
+      "tamanho": "Colossal",
+      "descricao": "Uma aberração aberrante em forma de anelídeo com quilômetros de segmentos quitinosos vermelhos, bocarra espiralada com milhares de presas e matéria viva corrompida da anticriação.",
+      "iniciativa": 10,
+      "percepcao": 14,
+      "sentidos": "Sentido sísmico 36m, percepção às cegas 24m",
+      "defesa": 36,
+      "pontos_de_vida": 580,
+      "fortitude": 28,
+      "reflexos": 14,
+      "vontade": 18,
+      "resistencias": {
+        "dano": 10,
+        "acido": 20
+      },
+      "imunidades": [
+        "Acertos críticos",
+        "efeitos mentais",
+        "veneno"
+      ],
+      "deslocamento": "15m (10q), escavação 15m (10q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida Voraz",
+          "ataque": "+31",
+          "dano": "4d10+24",
+          "critico": "19",
+          "tipo_dano": "perfuração e ácido"
+        },
+        {
+          "arma": "Pancada com Cauda",
+          "ataque": "+29",
+          "dano": "3d12+20",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Engolir (Livre)",
+          "tipo": "Ativa",
+          "descricao": "Se acertar uma mordida em criatura Enorme ou menor, pode fazer manobra agarrar (+35). Se vencer, engole a criatura. No estômago ela sofre 6d10 de ácido e matéria vermelha por rodada."
+        },
+        {
+          "nome": "Aura de Loucura da Tormenta",
+          "tipo": "Passiva",
+          "descricao": "Estar em alcance médio exige teste de Vontade CD 28; se falhar, o personagem sofre 2d6 de dano de Carisma e fica confuso por 1d4 rodadas."
+        },
+        {
+          "nome": "Corrosão da Matéria Vermelha",
+          "tipo": "Passiva",
+          "descricao": "Qualquer arma de metal mundano que atinja o verme é destruída por sua secreção ácida (armas mágicas têm direito a Fort CD 28)."
+        }
+      ],
+      "atributos": {
+        "for": 13,
+        "des": 0,
+        "con": 11,
+        "int": -4,
+        "sab": 2,
+        "car": -3
+      },
+      "pericias": [
+        "Atletismo +28"
+      ],
+      "equipamento": [],
+      "tesouro": "Nenhum"
+    },
+    {
+      "nome": "Alto Comandante Finntroll",
+      "nd": "12",
+      "tipo": "Humanoide (finntroll)",
+      "tamanho": "Médio",
+      "descricao": "Lorde tirânico dos elfos negros subterrâneos das profundezas de Trollkyrkja, combinando mutações orgânicas nojentas com feitiçaria arcana e crueldade tática.",
+      "iniciativa": 20,
+      "percepcao": 21,
+      "sentidos": "Visão no escuro",
+      "defesa": 38,
+      "pontos_de_vida": 390,
+      "fortitude": 23,
+      "reflexos": 22,
+      "vontade": 25,
+      "resistencias": {
+        "acido": 10,
+        "frio": 10
+      },
+      "imunidades": [
+        "Encantamento",
+        "sono"
+      ],
+      "deslocamento": "9m (6q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Cimitarra de Cogumelo Negro x2",
+          "ataque": "+29",
+          "dano": "2d6+16",
+          "critico": "18",
+          "tipo_dano": "corte mais 2d8 trevas e veneno"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Disparo Espórico Tóxico",
+          "ataque": "+28",
+          "dano": "3d6+12",
+          "critico": "x3",
+          "tipo_dano": "veneno e ácido"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Regeneração Troll",
+          "tipo": "Passiva",
+          "descricao": "Recupera 20 PV no início de cada um dos seus turnos. Dano de fogo ou ácido desativa a regeneração até o fim da rodada seguinte."
+        },
+        {
+          "nome": "Arsenal Arcana Fúngica",
+          "tipo": "Ativa",
+          "descricao": "Conjura magias de 4º círculo (CD 28): Erupção de Esporos, Raio Polar, Teletransporte e Muralha de Ossos/Esporos."
+        },
+        {
+          "nome": "Comando Sádico (Reação)",
+          "tipo": "Ativa",
+          "descricao": "Quando um lacaio próximo ataca, concede +4 no acerto e +2d6 de dano a ele, estimulando o sacrifício."
+        }
+      ],
+      "atributos": {
+        "for": 5,
+        "des": 7,
+        "con": 6,
+        "int": 8,
+        "sab": 4,
+        "car": 5
+      },
+      "pericias": [
+        "Guerra +24",
+        "Misticismo +24",
+        "Enganação +21",
+        "Furtividade +23"
+      ],
+      "equipamento": [
+        "Cimitarra magistral de quitina",
+        "manto de fungos vivos protetores"
+      ],
+      "tesouro": "Dobro"
+    },
+    {
+      "nome": "Dragão Vermelho Adulto",
+      "nd": "13",
+      "tipo": "Monstro (dragão)",
+      "tamanho": "Enorme",
+      "descricao": "A personificação da tirania e avareza. Soberano dos vulcões e das Montanhas Sanguinárias, este dragão comanda legiões e queima exércitos inteiros com um único sopro.",
+      "iniciativa": 18,
+      "percepcao": 22,
+      "sentidos": "Faro, percepção às cegas 18m, visão no escuro",
+      "defesa": 41,
+      "pontos_de_vida": 550,
+      "fortitude": 27,
+      "reflexos": 19,
+      "vontade": 23,
+      "resistencias": {
+        "dano": 10
+      },
+      "imunidades": [
+        "Fogo",
+        "paralisia",
+        "sono"
+      ],
+      "deslocamento": "12m (8q), voo 24m (16q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida Ardente",
+          "ataque": "+33",
+          "dano": "3d10+20",
+          "critico": "19",
+          "tipo_dano": "perfuração mais 3d6 fogo"
+        },
+        {
+          "arma": "Garras x2",
+          "ataque": "+33",
+          "dano": "2d8+20",
+          "critico": "x2",
+          "tipo_dano": "corte"
+        },
+        {
+          "arma": "Asas x2",
+          "ataque": "+31",
+          "dano": "1d10+20",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Sopro de Fogo Devastador (Padrão)",
+          "tipo": "Ativa",
+          "descricao": "Cone de 18m de chamas puras que causa 16d10 pontos de dano de fogo (Reflexos CD 30 reduz à metade). O fogo derrete armaduras metálicas normais instantaneamente. Recarga 1d4 rodadas."
+        },
+        {
+          "nome": "Aura de Calor Vulcânico",
+          "tipo": "Passiva",
+          "descricao": "Qualquer criatura que comece seu turno a até 6m do dragão sofre 4d6 de dano de fogo automaticamente."
+        },
+        {
+          "nome": "Presença Aterradora",
+          "tipo": "Passiva",
+          "descricao": "Vontade CD 29 ou fica apavorado por 1d4 rodadas e abalado até o fim do combate."
+        }
+      ],
+      "atributos": {
+        "for": 11,
+        "des": 3,
+        "con": 9,
+        "int": 5,
+        "sab": 5,
+        "car": 6
+      },
+      "pericias": [
+        "Guerra +22",
+        "Intimidação +25",
+        "Misticismo +21",
+        "Percepção +22"
+      ],
+      "equipamento": [],
+      "tesouro": "Triplo"
+    },
+    {
+      "nome": "Lich Arquimago",
+      "nd": "13",
+      "tipo": "Morto-vivo",
+      "tamanho": "Médio",
+      "descricao": "Um conjurador mortal que trocou sua alma pela imortalidade necromântica, encerrando sua força vital num filactério. Possui séculos de conhecimento arcano proibido.",
+      "iniciativa": 22,
+      "percepcao": 24,
+      "sentidos": "Visão no escuro, percepção às cegas 18m",
+      "defesa": 38,
+      "pontos_de_vida": 360,
+      "fortitude": 20,
+      "reflexos": 22,
+      "vontade": 28,
+      "resistencias": {
+        "dano": 10,
+        "eletricidade": 15,
+        "frio": 20
+      },
+      "imunidades": [
+        "Acertos críticos",
+        "dano de trevas",
+        "efeitos corporais",
+        "metamorfose",
+        "paralisia",
+        "sono",
+        "veneno"
+      ],
+      "deslocamento": "9m (6q), voo 12m (8q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Toque Paralisante Frígido",
+          "ataque": "+28",
+          "dano": "3d8+12",
+          "critico": "x2",
+          "tipo_dano": "frio e trevas mais paralisia permanente (Fort CD 30 evita)"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Filactério Eterno",
+          "tipo": "Passiva",
+          "descricao": "Quando destruído, o lich reforma um novo corpo físico adjacente ao seu filactério oculto após 1d10 dias, com todos os seus PV e magias restaurados."
+        },
+        {
+          "nome": "Alta Arcana Proibida",
+          "tipo": "Ativa",
+          "descricao": "Lança magias arcanas de até 5º círculo com CD 30: Raio da Desintegração, Muralha Pragmática, Dedo da Morte, Bola de Fogo Maximizada e Campo de Força."
+        },
+        {
+          "nome": "Aura de Pavor Gélido",
+          "tipo": "Passiva",
+          "descricao": "Inimigos em alcance curto sofrem –2 em todos os testes de perícia e ataques devido ao frio sepulcral e aura de morte (Vontade CD 28 reduz o efeito)."
+        }
+      ],
+      "atributos": {
+        "for": 0,
+        "des": 5,
+        "con": 0,
+        "int": 11,
+        "sab": 7,
+        "car": 6
+      },
+      "pericias": [
+        "Conhecimento +29",
+        "Misticismo +31",
+        "Intimidação +26",
+        "Investigação +27"
+      ],
+      "equipamento": [
+        "Manto de arquimago profano",
+        "cajado de crânios arcanos",
+        "anéis mágicos"
+      ],
+      "tesouro": "Dobro"
+    },
+    {
+      "nome": "Carrasco da Tormenta (Lefeu Caçador)",
+      "nd": "13",
+      "tipo": "Monstro (lefeu)",
+      "tamanho": "Grande",
+      "descricao": "O executor das hostes lefeu enviado para massacrar paladinos e campeões dos deuses. Seus membros se esticam e transformam em cutelos de matéria avermelhada cristalina.",
+      "iniciativa": 24,
+      "percepcao": 21,
+      "sentidos": "Visão no escuro, percepção às cegas 24m",
+      "defesa": 43,
+      "pontos_de_vida": 480,
+      "fortitude": 26,
+      "reflexos": 25,
+      "vontade": 21,
+      "resistencias": {
+        "dano": 10,
+        "acido": 20
+      },
+      "imunidades": [
+        "Acertos críticos",
+        "efeitos mentais",
+        "veneno"
+      ],
+      "deslocamento": "15m (10q), escalada 15m (10q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Cutelo Biológico Vorpal x4",
+          "ataque": "+32",
+          "dano": "3d8+18",
+          "critico": "18/x3",
+          "tipo_dano": "corte profano anticriativo"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Chacina Sem Trégua",
+          "tipo": "Passiva",
+          "descricao": "Para cada acerto crítico que desfere na rodada, recebe um ataque corpo a corpo adicional imediato como ação livre."
+        },
+        {
+          "nome": "Golpe Decapitador Vorpal",
+          "tipo": "Passiva",
+          "descricao": "Em um acerto crítico, o alvo deve passar em Fortitude CD 29 ou tem um membro ou cabeça decepada, caindo a 0 PV instantaneamente."
+        },
+        {
+          "nome": "Passo da Anticriação (Movimento)",
+          "tipo": "Ativa",
+          "descricao": "Teleporta-se instantaneamente até 18m sem provocar ataques de oportunidade, ressurgindo em névoa vermelha tóxica."
+        }
+      ],
+      "atributos": {
+        "for": 10,
+        "des": 8,
+        "con": 8,
+        "int": 2,
+        "sab": 3,
+        "car": -4
+      },
+      "pericias": [
+        "Acrobacia +25",
+        "Atletismo +27",
+        "Furtividade +25",
+        "Intimidação +24"
+      ],
+      "equipamento": [],
+      "tesouro": "Nenhum"
+    },
+    {
+      "nome": "Manticora Anciã Soberana",
+      "nd": "13",
+      "tipo": "Monstro",
+      "tamanho": "Enorme",
+      "descricao": "Predador colossal das savanas e picos selvagens, essa manticora centenária desenvolveu couraça impenetrável e espinhos caudais capazes de perfurar blindagens de cerco.",
+      "iniciativa": 21,
+      "percepcao": 22,
+      "sentidos": "Faro, visão no escuro",
+      "defesa": 40,
+      "pontos_de_vida": 510,
+      "fortitude": 26,
+      "reflexos": 23,
+      "vontade": 18,
+      "resistencias": {
+        "dano": 10
+      },
+      "imunidades": [
+        "Veneno"
+      ],
+      "deslocamento": "12m (8q), voo 21m (14q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida",
+          "ataque": "+32",
+          "dano": "3d8+18",
+          "critico": "19",
+          "tipo_dano": "perfuração"
+        },
+        {
+          "arma": "Garras x2",
+          "ataque": "+32",
+          "dano": "2d6+18",
+          "critico": "x2",
+          "tipo_dano": "corte"
+        },
+        {
+          "arma": "Ferrão da Cauda",
+          "ataque": "+30",
+          "dano": "2d8+18",
+          "critico": "19/x3",
+          "tipo_dano": "perfuração mais veneno mortal"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Salva de Espinhos Caudais (Padrão)",
+          "ataque": "+30",
+          "dano": "6d6+15",
+          "critico": "19",
+          "tipo_dano": "perfuração mais veneno debilitante em área de cone de 9m"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Veneno Paralisante Mortal",
+          "tipo": "Passiva",
+          "descricao": "Criaturas atingidas pelo ferrão sofrem 2d12 de dano de veneno por rodada e ficam paralisadas (Fortitude CD 29 reduz à metade e anula a paralisia)."
+        },
+        {
+          "nome": "Bote Aéreo Destruidor",
+          "tipo": "Ativa",
+          "descricao": "Ao investir voando, causa +4d8 de dano adicional e derruba alvos até tamanho Enorme."
+        }
+      ],
+      "atributos": {
+        "for": 10,
+        "des": 6,
+        "con": 9,
+        "int": -1,
+        "sab": 4,
+        "car": 0
+      },
+      "pericias": [
+        "Atletismo +27",
+        "Sobrevivência +21"
+      ],
+      "equipamento": [],
+      "tesouro": "Padrão"
+    },
+    {
+      "nome": "Dragão Marinho Ancião (Leviatã das Profundezas)",
+      "nd": "14",
+      "tipo": "Monstro (aquático, dragão)",
+      "tamanho": "Colossal",
+      "descricao": "Lorde mitológico dos mares de Arton e do Grande Oceano, capaz de afundar frotas inteiras gerando tsunamis, redemoinhos de água fervente e sopro pressurizado.",
+      "iniciativa": 16,
+      "percepcao": 23,
+      "sentidos": "Sentido sísmico marinho 60m, visão no escuro",
+      "defesa": 43,
+      "pontos_de_vida": 640,
+      "fortitude": 29,
+      "reflexos": 19,
+      "vontade": 24,
+      "resistencias": {
+        "dano": 10,
+        "frio": 20
+      },
+      "imunidades": [
+        "Afogamento",
+        "paralisia",
+        "sono"
+      ],
+      "deslocamento": "6m (4q), natação 30m (20q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida Abissal",
+          "ataque": "+35",
+          "dano": "4d10+24",
+          "critico": "19",
+          "tipo_dano": "perfuração mais esmagamento"
+        },
+        {
+          "arma": "Cauda Titânica",
+          "ataque": "+33",
+          "dano": "4d8+24",
+          "critico": "x2",
+          "tipo_dano": "impacto em arco de 9m"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Sopro de Jato de Alta Pressão e Vapor (Padrão)",
+          "tipo": "Ativa",
+          "descricao": "Dispara linha de 45m de água a jato fervente que causa 16d12 de dano de impacto e fogo escaldante e empurra alvos 18m para trás (Reflexos CD 31 reduz à metade e evita empurrão). Recarga 1d4 rodadas."
+        },
+        {
+          "nome": "Criar Maelstrom (Completa)",
+          "tipo": "Ativa",
+          "descricao": "Gera um redemoinho violento de 30m de raio. Qualquer embarcação sofre dano colossal e criaturas devem passar em Atletismo CD 31 ou são tragadas para o fundo sofrendo 8d8 de dano por rodada."
+        },
+        {
+          "nome": "Presença Aterradora Marinha",
+          "tipo": "Passiva",
+          "descricao": "Vontade CD 30 ou fica apavorado."
+        }
+      ],
+      "atributos": {
+        "for": 13,
+        "des": 2,
+        "con": 11,
+        "int": 5,
+        "sab": 6,
+        "car": 5
+      },
+      "pericias": [
+        "Atletismo +31",
+        "Sobrevivência +24"
+      ],
+      "equipamento": [],
+      "tesouro": "Triplo"
+    },
+    {
+      "nome": "Titã do Gelo Supremo (Senhor dos Jotunns)",
+      "nd": "14",
+      "tipo": "Humanoide (gigante)",
+      "tamanho": "Colossal",
+      "descricao": "Monarcas primordiais das Montanhas Uivantes esculpidos em geleiras eternas. Seu mero caminhar desencadeia avalanches e congela o próprio sangue das criaturas vivas.",
+      "iniciativa": 15,
+      "percepcao": 22,
+      "sentidos": "Visão na penumbra",
+      "defesa": 42,
+      "pontos_de_vida": 610,
+      "fortitude": 30,
+      "reflexos": 16,
+      "vontade": 22,
+      "resistencias": {
+        "dano": 10
+      },
+      "imunidades": [
+        "Frio"
+      ],
+      "deslocamento": "18m (12q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Machado Glacial Primordial x2",
+          "ataque": "+34",
+          "dano": "4d12+26",
+          "critico": "19/x3",
+          "tipo_dano": "corte mais 3d8 frio congelante"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Iceberg Arremessado",
+          "ataque": "+30",
+          "dano": "6d10+20",
+          "critico": "x2",
+          "tipo_dano": "impacto e frio (alcance longo)"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Nevasca do Zero Absoluto (Padrão)",
+          "tipo": "Ativa",
+          "descricao": "Cria uma tempestade de gelo em raio de 15m centrada nele. Causa 12d8 de dano de frio e petrifica alvos em blocos de gelo por 1d4 rodadas (Fortitude CD 31 reduz à metade e evita congelamento)."
+        },
+        {
+          "nome": "Pisar e Esmagar",
+          "tipo": "Ativa",
+          "descricao": "Pode atropelar alvos até tamanho Grande causando 4d10+26 de dano e deixando-os caídos e presos sob seus pés."
+        }
+      ],
+      "atributos": {
+        "for": 14,
+        "des": 1,
+        "con": 12,
+        "int": 3,
+        "sab": 5,
+        "car": 3
+      },
+      "pericias": [
+        "Atletismo +32",
+        "Intimidação +25"
+      ],
+      "equipamento": [
+        "Machado titânico forjado em gelo eterno",
+        "coroa de estalactites mágicas"
+      ],
+      "tesouro": "Dobro"
+    },
+    {
+      "nome": "Balor (Arquidemônio das Chamas Profanas)",
+      "nd": "14",
+      "tipo": "Monstro (demônio, extraplanar)",
+      "tamanho": "Grande",
+      "descricao": "General infernal dos planos inferiores que empunha uma espada relampejante e um chicote de fogo líquido, deixando cinzas e danação por onde pisa.",
+      "iniciativa": 25,
+      "percepcao": 25,
+      "sentidos": "Visão no escuro, percepção às cegas 24m",
+      "defesa": 44,
+      "pontos_de_vida": 520,
+      "fortitude": 28,
+      "reflexos": 25,
+      "vontade": 26,
+      "resistencias": {
+        "dano": 10,
+        "acido": 15,
+        "frio": 15
+      },
+      "imunidades": [
+        "Eletricidade",
+        "fogo",
+        "veneno"
+      ],
+      "deslocamento": "12m (8q), voo 27m (18q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Espada Vorpal de Chamas Negras",
+          "ataque": "+34",
+          "dano": "3d8+20",
+          "critico": "18/x3",
+          "tipo_dano": "corte profano mais 2d10 fogo"
+        },
+        {
+          "arma": "Chicote Ígneo Dilacerante",
+          "ataque": "+32",
+          "dano": "2d6+18",
+          "critico": "19",
+          "tipo_dano": "fogo e manobra puxar/agarrar automática (+34)"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Explosão Mortal Final",
+          "tipo": "Passiva",
+          "descricao": "Quando destruído, o balor detona numa bola de fogo infernal devastadora de 18m de raio que causa 20d10 de dano de fogo e profanação a todos na área (Reflexos CD 31 reduz à metade)."
+        },
+        {
+          "nome": "Aura de Incineração",
+          "tipo": "Passiva",
+          "descricao": "Criaturas em alcance curto sofrem 4d8 de dano de fogo no início de seus turnos."
+        },
+        {
+          "nome": "Magias Abissais",
+          "tipo": "Ativa",
+          "descricao": "Conjura como ação padrão à vontade: Teletransporte Maior, Tempestade de Fogo e Dissipar Magia Superior."
+        }
+      ],
+      "atributos": {
+        "for": 11,
+        "des": 7,
+        "con": 9,
+        "int": 6,
+        "sab": 6,
+        "car": 7
+      },
+      "pericias": [
+        "Enganação +26",
+        "Guerra +25",
+        "Intimidação +28",
+        "Misticismo +25"
+      ],
+      "equipamento": [
+        "Espada vorpal mágica abissal",
+        "chicote flamejante encantado"
+      ],
+      "tesouro": "Dobro"
+    },
+    {
+      "nome": "Guardião Solar Celuvial (Anjo Serafim)",
+      "nd": "14",
+      "tipo": "Espírito (celestial)",
+      "tamanho": "Grande",
+      "descricao": "Arauto de luz dourada divina enviado pelos Deuses Maiores da Justiça e da Ordem para purificar corrupções titânicas, anular mortos-vivos e julgar os ímpios.",
+      "iniciativa": 23,
+      "percepcao": 26,
+      "sentidos": "Visão no escuro, percepção às cegas 24m",
+      "defesa": 43,
+      "pontos_de_vida": 490,
+      "fortitude": 26,
+      "reflexos": 25,
+      "vontade": 29,
+      "resistencias": {
+        "dano": 10,
+        "frio": 15,
+        "fogo": 15
+      },
+      "imunidades": [
+        "Dano de luz/eletricidade",
+        "efeitos mentais",
+        "petrificação",
+        "veneno"
+      ],
+      "deslocamento": "12m (8q), voo 30m (20q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Lança da Alvorada Sagrada x2",
+          "ataque": "+33",
+          "dano": "3d8+20",
+          "critico": "19/x3",
+          "tipo_dano": "perfuração mais 3d8 dano de luz radiante"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Raio de Julgamento Solar",
+          "ataque": "+32",
+          "dano": "8d8+16",
+          "critico": "x3",
+          "tipo_dano": "luz divina radiante"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Aura de Pureza Radiante",
+          "tipo": "Passiva",
+          "descricao": "Aliados em alcance curto recebem +4 em todos os testes de resistência. Mortos-vivos e criaturas malignas na área sofrem 4d6 de dano de luz no início de seus turnos."
+        },
+        {
+          "nome": "Julgamento Divino (Padrão)",
+          "tipo": "Ativa",
+          "descricao": "Feixe solar concentrado que atinge área de 6m de raio em alcance longo causando 14d10 de luz pura e banindo criaturas invocadas/aberrações (Vontade CD 31 reduz à metade e evita o banimento)."
+        }
+      ],
+      "atributos": {
+        "for": 9,
+        "des": 7,
+        "con": 8,
+        "int": 6,
+        "sab": 9,
+        "car": 8
+      },
+      "pericias": [
+        "Cura +27",
+        "Intuição +28",
+        "Misticismo +26",
+        "Religião +29"
+      ],
+      "equipamento": [
+        "Lança divina consagrada",
+        "armadura de placas celestiais"
+      ],
+      "tesouro": "Padrão"
+    },
+    {
+      "nome": "Dragão Negro Ancião (Tirano das Trevas)",
+      "nd": "15",
+      "tipo": "Monstro (dragão)",
+      "tamanho": "Colossal",
+      "descricao": "Senhor dos pântanos mortíferos de Aslothia e ermos apodrecidos, com milênios de idade. Suas escamas negras absorvem a luz ao redor e seu sopro dissolve pedra e aço em segundos.",
+      "iniciativa": 20,
+      "percepcao": 26,
+      "sentidos": "Faro, percepção às cegas 24m, visão no escuro",
+      "defesa": 46,
+      "pontos_de_vida": 720,
+      "fortitude": 32,
+      "reflexos": 22,
+      "vontade": 27,
+      "resistencias": {
+        "dano": 15
+      },
+      "imunidades": [
+        "Acido",
+        "paralisia",
+        "sono",
+        "trevas"
+      ],
+      "deslocamento": "15m (10q), natação 18m (12q), voo 27m (18q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordida Ácida Corrosiva",
+          "ataque": "+37",
+          "dano": "4d10+26",
+          "critico": "19",
+          "tipo_dano": "perfuração mais 4d6 ácido"
+        },
+        {
+          "arma": "Garras x2",
+          "ataque": "+37",
+          "dano": "3d8+26",
+          "critico": "x2",
+          "tipo_dano": "corte"
+        },
+        {
+          "arma": "Cauda Titânica",
+          "ataque": "+35",
+          "dano": "3d10+26",
+          "critico": "x2",
+          "tipo_dano": "impacto"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Sopro Cáustico Cataclísmico (Padrão)",
+          "tipo": "Ativa",
+          "descricao": "Linha de 45m de ácido concentrado borbulhante que causa 20d10 pontos de dano ácido (Reflexos CD 33 reduz à metade). Destrói equipamentos não mágicos e reduz a Defesa de quem falhar no teste em –5 por 1 minuto. Recarga 1d4 rodadas."
+        },
+        {
+          "nome": "Pântano de Podridão Instantâneo",
+          "tipo": "Ativa",
+          "descricao": "Transforma o solo ao seu redor em raio de 18m em lama ácida fervilhante: terreno difícil onde criaturas afundam e sofrem 6d6 de dano de ácido por turno."
+        },
+        {
+          "nome": "Presença Aterradora Antiga",
+          "tipo": "Passiva",
+          "descricao": "Vontade CD 32 ou apavorado por 1d4 rodadas."
+        }
+      ],
+      "atributos": {
+        "for": 12,
+        "des": 4,
+        "con": 12,
+        "int": 6,
+        "sab": 6,
+        "car": 6
+      },
+      "pericias": [
+        "Furtividade +21",
+        "Intimidação +29",
+        "Misticismo +25",
+        "Sobrevivência +25"
+      ],
+      "equipamento": [],
+      "tesouro": "Triplo"
+    },
+    {
+      "nome": "Hidra Ancestral de Doze Cabeças",
+      "nd": "15",
+      "tipo": "Monstro",
+      "tamanho": "Colossal",
+      "descricao": "Monstruosidade primordial reverenciada como deusa menor pelos trogloditas e povos selvagens. Suas doze cabeças serpenteantes atacam simultaneamente em todas as direções.",
+      "iniciativa": 18,
+      "percepcao": 25,
+      "sentidos": "Faro, visão na penumbra",
+      "defesa": 44,
+      "pontos_de_vida": 780,
+      "fortitude": 33,
+      "reflexos": 22,
+      "vontade": 19,
+      "resistencias": {
+        "dano": 10
+      },
+      "imunidades": [
+        "Flanqueamento",
+        "surpresa"
+      ],
+      "deslocamento": "12m (8q), natação 12m (8q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Mordidas Múltiplas (até 6 ataques)",
+          "ataque": "+34",
+          "dano": "2d10+20",
+          "critico": "19",
+          "tipo_dano": "perfuração mais veneno necrosante"
+        }
+      ],
+      "ataques_a_distancia": [],
+      "habilidades_especiais": [
+        {
+          "nome": "Regeneração Hidra Extrema",
+          "tipo": "Passiva",
+          "descricao": "A hidra regenera 40 PV no início de seu turno. Se uma cabeça for cortada por acerto crítico, duas cabeças nascem no lugar a menos que o corte sofra dano de fogo ou ácido imediatamente."
+        },
+        {
+          "nome": "Rajada de Mordidas em Arco (Completa)",
+          "tipo": "Ativa",
+          "descricao": "Ataca todas as criaturas dentro do seu alcance natural de 6m. Cada criatura é alvo de duas mordidas com +34 no acerto."
+        },
+        {
+          "nome": "Veneno Necrosante de Megalokk",
+          "tipo": "Passiva",
+          "descricao": "Fortitude CD 32 ou sofre 3d10 de veneno e fica debilitado."
+        }
+      ],
+      "atributos": {
+        "for": 13,
+        "des": 3,
+        "con": 13,
+        "int": -3,
+        "sab": 3,
+        "car": -2
+      },
+      "pericias": [
+        "Atletismo +33",
+        "Percepção +25"
+      ],
+      "equipamento": [],
+      "tesouro": "Nenhum"
+    },
+    {
+      "nome": "Matriarca Lefeu (Tecelã da Tormenta)",
+      "nd": "15",
+      "tipo": "Monstro (lefeu)",
+      "tamanho": "Enorme",
+      "descricao": "Uma entidade suprema das Áreas de Tormenta, responsável por assimilar almas e incubar novos horrores lefeu. Seu corpo combina aracnídeo, espinhos quitinosos e rostos humanos gemendo.",
+      "iniciativa": 24,
+      "percepcao": 27,
+      "sentidos": "Sentido sísmico 36m, percepção às cegas 24m, visão no escuro",
+      "defesa": 47,
+      "pontos_de_vida": 670,
+      "fortitude": 30,
+      "reflexos": 27,
+      "vontade": 29,
+      "resistencias": {
+        "dano": 15,
+        "acido": 20
+      },
+      "imunidades": [
+        "Acertos críticos",
+        "efeitos mentais",
+        "metamorfose",
+        "veneno"
+      ],
+      "deslocamento": "15m (10q), escalada 15m (10q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Garras Quitinosas x4",
+          "ataque": "+36",
+          "dano": "3d8+22",
+          "critico": "19",
+          "tipo_dano": "corte e corrosão rubra"
+        },
+        {
+          "arma": "Ferrão Ovipositor",
+          "ataque": "+34",
+          "dano": "2d12+22",
+          "critico": "x3",
+          "tipo_dano": "perfuração mais implante de parasita lefeu"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Teia de Matéria Vermelha (Padrão)",
+          "ataque": "+34",
+          "dano": "Enredamento",
+          "critico": "-",
+          "tipo_dano": "alcance médio; enreda e imobiliza (Reflexos CD 32 evita, rasgar exige Atletismo CD 34)"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Implante de Parasita Lefeu",
+          "tipo": "Passiva",
+          "descricao": "Criatura atingida pelo ferrão deve passar em Fortitude CD 33 ou é inoculada. Sofre 4d8 de dano de essência por rodada; se morrer sob esse efeito, seu cadáver eclode em 2d4 Chasqueadores Lefeu."
+        },
+        {
+          "nome": "Magia da Anticriação Aberrante",
+          "tipo": "Ativa",
+          "descricao": "Conjura magias aberrantes com CD 33: Tempestade Rubra, Toque da Corrupção e Ilusão Psíquica da Tormenta."
+        },
+        {
+          "nome": "Aura de Loucura Devoradora",
+          "tipo": "Passiva",
+          "descricao": "Vontade CD 32 ou o personagem sofre 3d8 de dano psíquico por turno e fica pasmo."
+        }
+      ],
+      "atributos": {
+        "for": 11,
+        "des": 9,
+        "con": 11,
+        "int": 8,
+        "sab": 7,
+        "car": -3
+      },
+      "pericias": [
+        "Enganação +27",
+        "Furtividade +29",
+        "Misticismo +31",
+        "Iniciativa +24"
+      ],
+      "equipamento": [],
+      "tesouro": "Nenhum"
+    },
+    {
+      "nome": "Colosso de Aço Caído (Golem Titânico Antigo)",
+      "nd": "15",
+      "tipo": "Construto",
+      "tamanho": "Colossal",
+      "descricao": "Máquina de guerra remanescente de impérios mágicos pré-cataclisma. Carrega canhões de cerco no peito e espadas gigantescas capazes de demolir castelos inteiros.",
+      "iniciativa": 12,
+      "percepcao": 20,
+      "sentidos": "Percepção às cegas 24m, visão no escuro",
+      "defesa": 48,
+      "pontos_de_vida": 750,
+      "fortitude": 34,
+      "reflexos": 15,
+      "vontade": 21,
+      "resistencias": {
+        "dano": 25
+      },
+      "imunidades": [
+        "Acertos críticos",
+        "dano de energia",
+        "efeitos corporais",
+        "magia",
+        "paralisia",
+        "sono",
+        "veneno"
+      ],
+      "deslocamento": "15m (10q)",
+      "ataques_corpo_a_corpo": [
+        {
+          "arma": "Lâmina Colossal de Adamante",
+          "ataque": "+37",
+          "dano": "6d8+28",
+          "critico": "19/x3",
+          "tipo_dano": "corte que ignora até 20 de RD"
+        },
+        {
+          "arma": "Pancada Titânica",
+          "ataque": "+35",
+          "dano": "4d12+28",
+          "critico": "x2",
+          "tipo_dano": "impacto e derrubada automática"
+        }
+      ],
+      "ataques_a_distancia": [
+        {
+          "arma": "Canhão de Pólvora Arcana (Padrão)",
+          "ataque": "+33",
+          "dano": "10d10+20",
+          "critico": "19/x3",
+          "tipo_dano": "impacto e fogo em raio de 9m (Reflexos CD 32 reduz à metade)"
+        }
+      ],
+      "habilidades_especiais": [
+        {
+          "nome": "Blindagem Impenetrável",
+          "tipo": "Passiva",
+          "descricao": "Reduz todo o dano sofrido em 25 pontos e reflete magias de projétil ou feixes de volta para o conjurador num resultado 1-2 em 1d6."
+        },
+        {
+          "nome": "Demolidor de Fortalezas",
+          "tipo": "Passiva",
+          "descricao": "Causa dano quádruplo contra objetos e estruturas sólidas."
+        }
+      ],
+      "atributos": {
+        "for": 15,
+        "des": 0,
+        "con": 0,
+        "int": -5,
+        "sab": 2,
+        "car": -5
+      },
+      "pericias": [
+        "Atletismo +35"
+      ],
+      "equipamento": [],
+      "tesouro": "Dobro (componentes mecânicos e joias arcanas)"
+    }
+  ]
+}
