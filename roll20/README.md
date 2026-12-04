@@ -22,10 +22,43 @@ Criar ficha nova exige ser Mestre da campanha.
 
 ## Instalação
 
-Gere os pacotes com `python ferramentas/empacotar.py`. Eles ficam em `dist/`.
+Os pacotes ficam em `roll20/dist/` no repositório `t20-exports`. Se a pasta não existir, gere os pacotes primeiro, a partir da raiz do repositório:
 
-- **Chrome:** `chrome://extensions` → Modo do desenvolvedor → **Carregar sem compactação** → pasta `dist/chrome`.
-- **Firefox:** `about:debugging` → Este Firefox → **Carregar extensão temporária** → `dist/ameacas-t20-roll20-firefox-<versão>.xpi`. Para instalar de forma permanente, assine como "não listada" no AMO.
+```powershell
+python roll20/ferramentas/empacotar.py
+```
+
+### Chrome
+
+1. Abra `chrome://extensions`.
+2. Ligue **Modo do desenvolvedor**, no canto superior direito.
+3. Clique em **Carregar sem compactação** e escolha a pasta `roll20/dist/chrome`. Escolha a pasta, não o `.zip`.
+4. Abra ou recarregue a sala no Roll20. O botão vermelho **Ameaças T20** aparece no canto inferior esquerdo.
+
+A extensão continua instalada quando você fecha o Chrome. Para atualizar, gere os pacotes de novo e clique em **↻ Recarregar** no cartão da extensão em `chrome://extensions`.
+
+### Firefox
+
+#### Para testar (até fechar o Firefox)
+
+1. Abra `about:debugging`.
+2. Clique em **Este Firefox** e depois em **Carregar extensão temporária…**.
+3. Escolha o arquivo `roll20/dist/ameacas-t20-roll20-firefox-<versão>.xpi`.
+4. Abra ou recarregue a sala no Roll20.
+
+A extensão some quando o Firefox fecha. Isso acontece porque ela não tem a assinatura da Mozilla.
+
+#### Para deixar instalada de vez
+
+Escolha uma destas opções:
+
+- **Assinar como "não listada"** no site de extensões da Mozilla (addons.mozilla.org). Envie o `.xpi`, escolha **Por conta própria**, baixe o `.xpi` assinado e arraste para uma janela do Firefox. Ela não fica pública e funciona no Firefox comum. Essa é a melhor opção.
+- **Usar o Firefox Developer Edition ou o Nightly.** Em `about:config`, mude `xpinstall.signatures.required` para `false` e arraste o `.xpi` para a janela.
+
+### Nos dois navegadores
+
+- Criar ficha nova exige ser Mestre da campanha.
+- Se o botão não aparecer, recarregue a página da sala. A extensão só funciona nas páginas `app.roll20.net/editor`.
 
 ## Atualizar os dados
 
