@@ -2,3 +2,6 @@ packs/
 *.zip
 build/relatorio.json
 __pycache__/
+roll20/dist/
+roll20/saida/
+*.xpi

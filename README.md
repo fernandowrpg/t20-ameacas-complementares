@@ -10,6 +10,10 @@ No Foundry: **Add-on Modules → Install Module**, cole o manifesto:
 https://github.com/fernandowrpg/t20-ameacas-complementares/releases/latest/download/module.json
 ```
 
+## Extensão para Roll20
+
+A pasta [`roll20/`](roll20/README.md) tem uma extensão para Chrome e Firefox que importa estas e as demais ameaças dos livros para fichas de ameaça do Roll20.
+
 ## Estrutura
 
 - `exports/`: ameaças exportadas (JSON de origem)

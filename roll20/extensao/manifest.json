@@ -1,0 +1,10 @@
+{
+  "manifest_version": 2,
+  "name": "Ameaças T20 para Roll20",
+  "version": "2.0.0",
+  "description": "Importa para o Roll20 as 847 fichas de ameaça de Tormenta20 dos repositórios (Ameaças de Arton, Bestiário, Deuses de Arton, Revistas 13–20 e homebrew).",
+  "browser_specific_settings": { "gecko": { "id": "ameacas-t20-roll20@fernandowrpg", "strict_min_version": "109.0" } },
+  "icons": { "48": "icon48.png", "96": "icon96.png" },
+  "content_scripts": [{ "matches": ["https://app.roll20.net/editor*"], "js": ["content.js"], "run_at": "document_end" }],
+  "web_accessible_resources": ["data.js", "page.js"]
+}
