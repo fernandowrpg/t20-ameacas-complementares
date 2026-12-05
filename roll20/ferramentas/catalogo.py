@@ -1,4 +1,4 @@
-"""Catálogo (CSV/JSON/MD) de todas as ameaças de Tormenta20 dos repositórios locais num catálogo único."""
+"""Catálogo (CSV/JSON/MD) de todas as ameaças de Tormenta20 dos repositórios locais e dos PDFs extraídos (fontes/pdf_blocos.json)."""
 import csv, glob, json, os, re, sys
 from fractions import Fraction
 
@@ -62,6 +62,22 @@ for f in sorted(glob.glob(f"{GIT}/t20-avatares-de-arton/src/avatares/*.json")):
         defesa=s["attributes"].get("defesa", {}).get("value", ""), categoria="Avatares",
         fonte="Deuses de Arton", pagina=pg, repo="t20-avatares-de-arton",
         arquivo="src/avatares/" + os.path.basename(f)))
+
+# 4) Livros em PDF (hoje o livro básico): blocos extraídos por pdf_ameacas.py
+TAMANHOS = ("Minúsculo", "Minúscula", "Pequeno", "Pequena", "Médio", "Média", "Grande", "Enorme", "Colossal")
+pdf = os.path.join(AQUI, "..", "fontes", "pdf_blocos.json")
+if os.path.exists(pdf):
+    d = json.load(open(pdf, encoding="utf-8"))
+    for b in d["blocos"]:
+        get = lambda pre: next((e for e in b["entries"] if e.startswith(pre)), "")
+        pv = (re.search(r"[\d.]+", get("Pontos de Vida")) or [""])[0].replace(".", "")
+        df = (re.search(r"Defesa (\d+)", get("Defesa")) or [None, ""])[1]
+        tipo, tam = b["tipo"], ""
+        mt = re.match(r"^(.*?)\s+(%s)$" % "|".join(TAMANHOS), tipo)
+        if mt: tipo, tam = mt.groups()
+        rows.append(dict(nome=b["nome"], nd=b["nd"], tipo=tipo, tamanho=tam, papel=" · ".join(b["icons"]), pv=pv,
+            defesa=df, categoria="Livro básico", fonte=d["labels"].get(b["src"], b["src"]), pagina=b["page"],
+            repo="t20-exports", arquivo="roll20/fontes/pdf_blocos.json"))
 
 for r in rows: r["nd_num"] = nd_num(r["nd"])
 

@@ -846,3 +846,83 @@ Beluhga, a Dragoa-Rainha do Gelo;S;Monstro;Colossal;;2400;66;NPC;Revista Torment
 Beluhga, a Dragoa-Rainha do Gelo e da Luz;S+;Monstro;Colossal;;4000;68;NPC;Revista Tormenta20 #20;25;duelo-de-dragoes;duelo-de-dragoes;07 Fichas/RT20 Duelo de Dragões/Beluhga do Gelo e da Luz (RT20).md
 Beluhga, a Voz de Kallyadranoch;S+;Espírito;Médio;;4000;71;NPC;Revista Tormenta20 #20;24;duelo-de-dragoes;duelo-de-dragoes;07 Fichas/RT20 Duelo de Dragões/Beluhga, a Voz de Kallyadranoch (RT20).md
 Sckhar, o Dragão-Rei do Fogo;S+;Monstro;Colossal;;4000;71;NPC;Revista Tormenta20 #20;28;duelo-de-dragoes;duelo-de-dragoes;07 Fichas/RT20 Duelo de Dragões/Sckhar (RT20).md
+Bandido;1/4;Humanoide (humano);Médio;Lacaio;6;13;Livro básico;Tormenta20 Jogo do Ano;289;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Cascavel;1/4;Animal;Minúsculo;Lacaio;2;13;Livro básico;Tormenta20 Jogo do Ano;304;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Glop;1/4;Monstro;Pequeno;Lacaio;10;10;Livro básico;Tormenta20 Jogo do Ano;286;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Goblin Salteador;1/4;Humanoide (goblin);Pequeno;Lacaio;4;13;Livro básico;Tormenta20 Jogo do Ano;300;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Rato Gigante;1/4;Animal;Pequeno;Lacaio;3;12;Livro básico;Tormenta20 Jogo do Ano;286;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Zumbi;1/4;Morto-vivo;Médio;Lacaio;20;11;Livro básico;Tormenta20 Jogo do Ano;297;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Guarda de Cidade;1/2;Humanoide (humano);Médio;Lacaio;8;15;Livro básico;Tormenta20 Jogo do Ano;289;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Jiboia;1/2;Animal;Médio;Lacaio;14;14;Livro básico;Tormenta20 Jogo do Ano;304;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Lobo;1/2;Animal;Médio;Lacaio;14;14;Livro básico;Tormenta20 Jogo do Ano;290;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Orc combatente;1/2;Humanoide (orc);Médio;Lacaio;8;14;Livro básico;Tormenta20 Jogo do Ano;286;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Recruta Purista;1/2;Humanoide (humano);Médio;Lacaio;10;16;Livro básico;Tormenta20 Jogo do Ano;294;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Centauro combatente;1;Humanoide (centauro);Grande;Solo;35;16;Livro básico;Tormenta20 Jogo do Ano;290;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Chefe Bandido;1;Humanoide (humano);Médio;Solo;30;16;Livro básico;Tormenta20 Jogo do Ano;289;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Gnoll saqueador;1;Humanoide (gnoll);Médio;Lacaio;15;15;Livro básico;Tormenta20 Jogo do Ano;290;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Gorlogg;1;Animal;Grande;Solo;36;16;Livro básico;Tormenta20 Jogo do Ano;291;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Naja;1;Animal;Pequeno;Lacaio;13;17;Livro básico;Tormenta20 Jogo do Ano;304;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Sargento da Guarda;1;Humanoide (humano);Médio;Solo;28;17;Livro básico;Tormenta20 Jogo do Ano;289;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Soldado Purista;1;Humanoide (humano);Médio;Lacaio;20;20;Livro básico;Tormenta20 Jogo do Ano;294;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Trog;1;Humanoide (trog);Médio;Lacaio;11;16;Livro básico;Tormenta20 Jogo do Ano;292;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Aranha Gigante;2;Monstro;Grande;Solo;77;19;Livro básico;Tormenta20 Jogo do Ano;287;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Esqueleto;2;Morto-vivo;Médio;Lacaio;14;19;Livro básico;Tormenta20 Jogo do Ano;297;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Finntroll Caçador;2;Humanoide (finntroll);Médio;Solo;65;19;Livro básico;Tormenta20 Jogo do Ano;307;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Gnoll Filibusteiro;2;Humanoide (gnoll);Médio;Solo;60;19;Livro básico;Tormenta20 Jogo do Ano;291;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Gárgula;2;Construto;Médio;Solo;65;19;Livro básico;Tormenta20 Jogo do Ano;287;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Hobgoblin Soldado;2;Humanoide (hobgoblin);Médio;Lacaio;18;19;Livro básico;Tormenta20 Jogo do Ano;300;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Lobo-das-Cavernas;2;Animal;Grande;Solo;73;19;Livro básico;Tormenta20 Jogo do Ano;292;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Maníaco Lefou;2;Humanoide (lefou);Médio;Lacaio;25;18;Livro básico;Tormenta20 Jogo do Ano;314;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Orc Chefe;2;Humanoide (orc);Médio;Solo;66;19;Livro básico;Tormenta20 Jogo do Ano;286;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Centauro Xamã;3;Humanoide (centauro);Grande;Especial;35;21;Livro básico;Tormenta20 Jogo do Ano;290;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Cão do Inferno;3;Espírito;Grande;Solo;95;21;Livro básico;Tormenta20 Jogo do Ano;292;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Dragão Filhote;3;Monstro (dragão);Médio;Solo;140;22;Livro básico;Tormenta20 Jogo do Ano;310;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Enxame Kobold;3;Humanoide (kobold);Médio;Solo;60;17;Livro básico;Tormenta20 Jogo do Ano;310;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Goblin Engenhoqueiro;3;Humanoide (goblin);Pequeno;Especial;74;19;Livro básico;Tormenta20 Jogo do Ano;300;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Grifo;3;Monstro;Grande;Solo;110;19;Livro básico;Tormenta20 Jogo do Ano;292;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Guerreiro de Chifres;3;Espírito (demônio);Médio;Solo;100;21;Livro básico;Tormenta20 Jogo do Ano;287;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Nagah Guardião;3;Humanoide (nagah);Médio;Lacaio;45;21;Livro básico;Tormenta20 Jogo do Ano;305;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Sargento-mor;3;Humanoide (humano);Médio;Solo;105;24;Livro básico;Tormenta20 Jogo do Ano;294;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Sucuri;3;Animal;Grande;Solo;88;19;Livro básico;Tormenta20 Jogo do Ano;304;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Uktril;3;Monstro (lefeu);Médio;Lacaio;45;22;Livro básico;Tormenta20 Jogo do Ano;314;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Arauto de Thwor;4;Humanoide (humano);Médio;Solo;135;23;Livro básico;Tormenta20 Jogo do Ano;301;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Basilisco;4;Monstro;Médio;Solo;145;23;Livro básico;Tormenta20 Jogo do Ano;293;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Capelão de Guerra;4;Humanoide (humano);Médio;Especial;105;21;Livro básico;Tormenta20 Jogo do Ano;295;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Esqueleto de elite;4;Morto-vivo;Médio;Lacaio;60;25;Livro básico;Tormenta20 Jogo do Ano;297;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Turba Zumbi;4;Morto-vivo (bando);Grande;Lacaio;100;11;Livro básico;Tormenta20 Jogo do Ano;297;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Urso-Coruja;4;Monstro;Grande;Solo;145;23;Livro básico;Tormenta20 Jogo do Ano;293;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Aparição;5;Morto-vivo;Médio;Solo;110;23;Livro básico;Tormenta20 Jogo do Ano;298;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Capitão-Baluarte;5;Humanoide (humano);Médio;Especial;115;33;Livro básico;Tormenta20 Jogo do Ano;295;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Ganchador;5;Monstro;Grande;Solo;210;26;Livro básico;Tormenta20 Jogo do Ano;308;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Hobgoblin Mago de Batalha;5;Humanoide (hobgoblin);Médio;Especial;120;17;Livro básico;Tormenta20 Jogo do Ano;301;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Ogro;5;Humanoide (gigante);Grande;Solo;130;23;Livro básico;Tormenta20 Jogo do Ano;293;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Orc mutante;5;Humanoide (orc);Médio;Lacaio;55;22;Livro básico;Tormenta20 Jogo do Ano;286;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Otyugh;5;Monstro;Grande;Solo;213;24;Livro básico;Tormenta20 Jogo do Ano;315;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Serpe;5;Monstro;Grande;Solo;200;24;Livro básico;Tormenta20 Jogo do Ano;293;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Troll;5;Monstro;Grande;Solo;165;23;Livro básico;Tormenta20 Jogo do Ano;309;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Engenho de Guerra Goblin;6;Construto;Enorme;Solo;246;25;Livro básico;Tormenta20 Jogo do Ano;302;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Finntroll Feitor;6;Humanoide (finntroll);Médio;Especial;155;20;Livro básico;Tormenta20 Jogo do Ano;307;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Geraktril;6;Monstro (lefeu);Médio;Solo;240;30;Livro básico;Tormenta20 Jogo do Ano;314;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Mantícora;6;Monstro;Grande;Solo;240;26;Livro básico;Tormenta20 Jogo do Ano;287;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Nagah Mística;6;Humanoide (nagah);Médio;Especial;160;20;Livro básico;Tormenta20 Jogo do Ano;305;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Centopeia-dragão;7;Monstro;Enorme;Solo;275;27;Livro básico;Tormenta20 Jogo do Ano;288;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Cultista de Sszzaas;7;Humanoide (medusa);Médio;Especial;160;29;Livro básico;Tormenta20 Jogo do Ano;306;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Dragão Jovem;7;Monstro (dragão);Grande;Solo;320;32;Livro básico;Tormenta20 Jogo do Ano;310;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Necromante;7;Humanoide (elfo);Médio;Especial;180;23;Livro básico;Tormenta20 Jogo do Ano;298;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Devorador de Medos;8;Humanoide (bugbear);Médio;Solo;325;31;Livro básico;Tormenta20 Jogo do Ano;303;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Falange;8;Morto-vivo (bando);Grande;Lacaio;300;25;Livro básico;Tormenta20 Jogo do Ano;298;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Reishid;8;Monstro (lefeu);Médio;Especial;295;37;Livro básico;Tormenta20 Jogo do Ano;315;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Cavaleiro do Leopardo Sangrento;9;Humanoide (humano);Médio;Solo;270;36;Livro básico;Tormenta20 Jogo do Ano;295;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Sombra de Thwor;9;Humanoide (hobgoblin);Médio;Especial;295;33;Livro básico;Tormenta20 Jogo do Ano;303;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Troll das Cavernas;9;Monstro;Enorme;Solo;345;29;Livro básico;Tormenta20 Jogo do Ano;309;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Golem de Ferro;10;Construto;Grande;Solo;400;36;Livro básico;Tormenta20 Jogo do Ano;288;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Sacerdote de Aharadak;10;Humanoide (humano);Médio;Especial;315;38;Livro básico;Tormenta20 Jogo do Ano;316;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Tirano do Terceiro;10;Humanoide (humano);Médio;Solo;370;37;Livro básico;Tormenta20 Jogo do Ano;313;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Dragão Adulto;11;Monstro (dragão);Enorme;Solo;600;42;Livro básico;Tormenta20 Jogo do Ano;311;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Hidra;11;Monstro;Enorme;Solo;550;35;Livro básico;Tormenta20 Jogo do Ano;306;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Vampiro;12;Morto-vivo;Médio;Solo;550;45;Livro básico;Tormenta20 Jogo do Ano;299;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Lagash;13;Monstro;Enorme;Solo;660;41;Livro básico;Tormenta20 Jogo do Ano;306;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Colosso Supremo;14;Construto;Colossal;Solo;675;46;Livro básico;Tormenta20 Jogo do Ano;296;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Dragão Venerável;15;Monstro (dragão);Enorme;Solo;800;52;Livro básico;Tormenta20 Jogo do Ano;311;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Thuwarokk;16;Monstro (lefeu);Colossal;Solo;900;50;Livro básico;Tormenta20 Jogo do Ano;315;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json
+Dragão Rei;20;Monstro (dragão);Colossal;Solo;1400;62;Livro básico;Tormenta20 Jogo do Ano;312;t20-exports;t20-exports;roll20/fontes/pdf_blocos.json

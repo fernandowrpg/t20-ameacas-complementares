@@ -1,6 +1,6 @@
 # Ameaças de Tormenta20 nos repositórios
 
-847 ameaças únicas (1540 arquivos no total, contando cópias entre repositórios).
+927 ameaças únicas (1620 arquivos no total, contando cópias entre repositórios).
 
 | Fonte | Ameaças | Repositórios |
 |---|---:|---|
@@ -16,6 +16,7 @@
 | Revista Tormenta20 #18 | 10 | duelo-de-dragoes |
 | Revista Tormenta20 #19 | 9 | duelo-de-dragoes |
 | Revista Tormenta20 #20 | 5 | duelo-de-dragoes |
+| Tormenta20 Jogo do Ano | 80 | t20-exports |
 
 ## Ameaças Complementares (homebrew) (92)
 
@@ -923,3 +924,88 @@
 | Beluhga, a Dragoa-Rainha do Gelo e da Luz | S+ | Monstro |  | 4000 | 68 | NPC | 25 |
 | Beluhga, a Voz de Kallyadranoch | S+ | Espírito |  | 4000 | 71 | NPC | 24 |
 | Sckhar, o Dragão-Rei do Fogo | S+ | Monstro |  | 4000 | 71 | NPC | 28 |
+
+## Tormenta20 Jogo do Ano (80)
+
+| Nome | ND | Tipo | Papel | PV | Def | Categoria | Pág. |
+|---|---|---|---|---:|---:|---|---:|
+| Bandido | 1/4 | Humanoide (humano) | Lacaio | 6 | 13 | Livro básico | 289 |
+| Cascavel | 1/4 | Animal | Lacaio | 2 | 13 | Livro básico | 304 |
+| Glop | 1/4 | Monstro | Lacaio | 10 | 10 | Livro básico | 286 |
+| Goblin Salteador | 1/4 | Humanoide (goblin) | Lacaio | 4 | 13 | Livro básico | 300 |
+| Rato Gigante | 1/4 | Animal | Lacaio | 3 | 12 | Livro básico | 286 |
+| Zumbi | 1/4 | Morto-vivo | Lacaio | 20 | 11 | Livro básico | 297 |
+| Guarda de Cidade | 1/2 | Humanoide (humano) | Lacaio | 8 | 15 | Livro básico | 289 |
+| Jiboia | 1/2 | Animal | Lacaio | 14 | 14 | Livro básico | 304 |
+| Lobo | 1/2 | Animal | Lacaio | 14 | 14 | Livro básico | 290 |
+| Orc combatente | 1/2 | Humanoide (orc) | Lacaio | 8 | 14 | Livro básico | 286 |
+| Recruta Purista | 1/2 | Humanoide (humano) | Lacaio | 10 | 16 | Livro básico | 294 |
+| Centauro combatente | 1 | Humanoide (centauro) | Solo | 35 | 16 | Livro básico | 290 |
+| Chefe Bandido | 1 | Humanoide (humano) | Solo | 30 | 16 | Livro básico | 289 |
+| Gnoll saqueador | 1 | Humanoide (gnoll) | Lacaio | 15 | 15 | Livro básico | 290 |
+| Gorlogg | 1 | Animal | Solo | 36 | 16 | Livro básico | 291 |
+| Naja | 1 | Animal | Lacaio | 13 | 17 | Livro básico | 304 |
+| Sargento da Guarda | 1 | Humanoide (humano) | Solo | 28 | 17 | Livro básico | 289 |
+| Soldado Purista | 1 | Humanoide (humano) | Lacaio | 20 | 20 | Livro básico | 294 |
+| Trog | 1 | Humanoide (trog) | Lacaio | 11 | 16 | Livro básico | 292 |
+| Aranha Gigante | 2 | Monstro | Solo | 77 | 19 | Livro básico | 287 |
+| Esqueleto | 2 | Morto-vivo | Lacaio | 14 | 19 | Livro básico | 297 |
+| Finntroll Caçador | 2 | Humanoide (finntroll) | Solo | 65 | 19 | Livro básico | 307 |
+| Gnoll Filibusteiro | 2 | Humanoide (gnoll) | Solo | 60 | 19 | Livro básico | 291 |
+| Gárgula | 2 | Construto | Solo | 65 | 19 | Livro básico | 287 |
+| Hobgoblin Soldado | 2 | Humanoide (hobgoblin) | Lacaio | 18 | 19 | Livro básico | 300 |
+| Lobo-das-Cavernas | 2 | Animal | Solo | 73 | 19 | Livro básico | 292 |
+| Maníaco Lefou | 2 | Humanoide (lefou) | Lacaio | 25 | 18 | Livro básico | 314 |
+| Orc Chefe | 2 | Humanoide (orc) | Solo | 66 | 19 | Livro básico | 286 |
+| Centauro Xamã | 3 | Humanoide (centauro) | Especial | 35 | 21 | Livro básico | 290 |
+| Cão do Inferno | 3 | Espírito | Solo | 95 | 21 | Livro básico | 292 |
+| Dragão Filhote | 3 | Monstro (dragão) | Solo | 140 | 22 | Livro básico | 310 |
+| Enxame Kobold | 3 | Humanoide (kobold) | Solo | 60 | 17 | Livro básico | 310 |
+| Goblin Engenhoqueiro | 3 | Humanoide (goblin) | Especial | 74 | 19 | Livro básico | 300 |
+| Grifo | 3 | Monstro | Solo | 110 | 19 | Livro básico | 292 |
+| Guerreiro de Chifres | 3 | Espírito (demônio) | Solo | 100 | 21 | Livro básico | 287 |
+| Nagah Guardião | 3 | Humanoide (nagah) | Lacaio | 45 | 21 | Livro básico | 305 |
+| Sargento-mor | 3 | Humanoide (humano) | Solo | 105 | 24 | Livro básico | 294 |
+| Sucuri | 3 | Animal | Solo | 88 | 19 | Livro básico | 304 |
+| Uktril | 3 | Monstro (lefeu) | Lacaio | 45 | 22 | Livro básico | 314 |
+| Arauto de Thwor | 4 | Humanoide (humano) | Solo | 135 | 23 | Livro básico | 301 |
+| Basilisco | 4 | Monstro | Solo | 145 | 23 | Livro básico | 293 |
+| Capelão de Guerra | 4 | Humanoide (humano) | Especial | 105 | 21 | Livro básico | 295 |
+| Esqueleto de elite | 4 | Morto-vivo | Lacaio | 60 | 25 | Livro básico | 297 |
+| Turba Zumbi | 4 | Morto-vivo (bando) | Lacaio | 100 | 11 | Livro básico | 297 |
+| Urso-Coruja | 4 | Monstro | Solo | 145 | 23 | Livro básico | 293 |
+| Aparição | 5 | Morto-vivo | Solo | 110 | 23 | Livro básico | 298 |
+| Capitão-Baluarte | 5 | Humanoide (humano) | Especial | 115 | 33 | Livro básico | 295 |
+| Ganchador | 5 | Monstro | Solo | 210 | 26 | Livro básico | 308 |
+| Hobgoblin Mago de Batalha | 5 | Humanoide (hobgoblin) | Especial | 120 | 17 | Livro básico | 301 |
+| Ogro | 5 | Humanoide (gigante) | Solo | 130 | 23 | Livro básico | 293 |
+| Orc mutante | 5 | Humanoide (orc) | Lacaio | 55 | 22 | Livro básico | 286 |
+| Otyugh | 5 | Monstro | Solo | 213 | 24 | Livro básico | 315 |
+| Serpe | 5 | Monstro | Solo | 200 | 24 | Livro básico | 293 |
+| Troll | 5 | Monstro | Solo | 165 | 23 | Livro básico | 309 |
+| Engenho de Guerra Goblin | 6 | Construto | Solo | 246 | 25 | Livro básico | 302 |
+| Finntroll Feitor | 6 | Humanoide (finntroll) | Especial | 155 | 20 | Livro básico | 307 |
+| Geraktril | 6 | Monstro (lefeu) | Solo | 240 | 30 | Livro básico | 314 |
+| Mantícora | 6 | Monstro | Solo | 240 | 26 | Livro básico | 287 |
+| Nagah Mística | 6 | Humanoide (nagah) | Especial | 160 | 20 | Livro básico | 305 |
+| Centopeia-dragão | 7 | Monstro | Solo | 275 | 27 | Livro básico | 288 |
+| Cultista de Sszzaas | 7 | Humanoide (medusa) | Especial | 160 | 29 | Livro básico | 306 |
+| Dragão Jovem | 7 | Monstro (dragão) | Solo | 320 | 32 | Livro básico | 310 |
+| Necromante | 7 | Humanoide (elfo) | Especial | 180 | 23 | Livro básico | 298 |
+| Devorador de Medos | 8 | Humanoide (bugbear) | Solo | 325 | 31 | Livro básico | 303 |
+| Falange | 8 | Morto-vivo (bando) | Lacaio | 300 | 25 | Livro básico | 298 |
+| Reishid | 8 | Monstro (lefeu) | Especial | 295 | 37 | Livro básico | 315 |
+| Cavaleiro do Leopardo Sangrento | 9 | Humanoide (humano) | Solo | 270 | 36 | Livro básico | 295 |
+| Sombra de Thwor | 9 | Humanoide (hobgoblin) | Especial | 295 | 33 | Livro básico | 303 |
+| Troll das Cavernas | 9 | Monstro | Solo | 345 | 29 | Livro básico | 309 |
+| Golem de Ferro | 10 | Construto | Solo | 400 | 36 | Livro básico | 288 |
+| Sacerdote de Aharadak | 10 | Humanoide (humano) | Especial | 315 | 38 | Livro básico | 316 |
+| Tirano do Terceiro | 10 | Humanoide (humano) | Solo | 370 | 37 | Livro básico | 313 |
+| Dragão Adulto | 11 | Monstro (dragão) | Solo | 600 | 42 | Livro básico | 311 |
+| Hidra | 11 | Monstro | Solo | 550 | 35 | Livro básico | 306 |
+| Vampiro | 12 | Morto-vivo | Solo | 550 | 45 | Livro básico | 299 |
+| Lagash | 13 | Monstro | Solo | 660 | 41 | Livro básico | 306 |
+| Colosso Supremo | 14 | Construto | Solo | 675 | 46 | Livro básico | 296 |
+| Dragão Venerável | 15 | Monstro (dragão) | Solo | 800 | 52 | Livro básico | 311 |
+| Thuwarokk | 16 | Monstro (lefeu) | Solo | 900 | 50 | Livro básico | 315 |
+| Dragão Rei | 20 | Monstro (dragão) | Solo | 1400 | 62 | Livro básico | 312 |
