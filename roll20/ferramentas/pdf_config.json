@@ -1,0 +1,30 @@
+{
+ "sources": [
+  {
+   "id": "JdA",
+   "label": "Tormenta20 Jogo do Ano",
+   "path": "jamboeditora-t20-jogo-do.pdf",
+   "page_offset": -6
+  }
+ ],
+ "name_fix": {
+  "JdA:291:2": "Gorlogg",
+  "JdA:292:1": "Trog",
+  "Esqueleto de elite 2": "Esqueleto de elite"
+ },
+ "nd_fix": {
+  "JdA:291:2": "1",
+  "JdA:292:1": "1"
+ },
+ "tipo_fix": {
+  "JdA:291:2": "Animal Grande"
+ },
+ "text_fix": {
+  "JdA:294:Recruta Purista": [
+   [
+    "Ataque Corpo a Corpo",
+    "Corpo a Corpo"
+   ]
+  ]
+ }
+}

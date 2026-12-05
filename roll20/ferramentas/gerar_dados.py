@@ -1,7 +1,8 @@
 """Gera data.js da extensão a partir das ameaças dos repositórios locais.
 
-Fontes: notas de ameaça dos vaults (callout [!t20-ameaca]), ameaças complementares (t20-exports/exports)
-e avatares do t20-avatares-de-arton que não existem nos vaults.
+Fontes: notas de ameaça dos vaults (callout [!t20-ameaca]), ameaças complementares (t20-exports/exports),
+avatares do t20-avatares-de-arton que não existem nos vaults e os blocos extraídos de PDFs
+(../fontes/pdf_blocos.json, gerado por pdf_ameacas.py; hoje o livro básico, Tormenta20 Jogo do Ano).
 Uso: python gerar_dados.py   (grava ../extensao/data.js e ../saida/threats.json, problemas.txt)
 T20_REPOS = pasta com os repositórios (padrão: a pasta que contém o t20-exports).
 """
@@ -161,6 +162,10 @@ def main(out):
     for f in sorted(glob.glob(f'{GIT}/t20-avatares-de-arton/src/avatares/*.json')):
         b = from_foundry(f)
         if norm(b['nome']) not in vault_names: add(b, 't20-avatares-de-arton/src/avatares/' + os.path.basename(f))
+    pdf = os.path.join(AQUI, '..', 'fontes', 'pdf_blocos.json')
+    if os.path.exists(pdf):
+        d = json.load(open(pdf, encoding='utf-8')); LABEL.update(d['labels'])
+        for b in d['blocos']: add(dict(b), 'PDF %s p.%s' % (d['labels'].get(b['src'], b['src']), b['page']))
 
     entries, problems, threats = [], [], []
     for b in blocks:
