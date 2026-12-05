@@ -107,10 +107,12 @@
   #t20a-btn.t20a-dark,#t20a-panel.t20a-dark{--t-bg:#171717;--t-bg2:#111111;--t-fg:#E6E6E6;--t-fg2:#C2C2C2;--t-border:#5A5A5A;--t-border2:#8A8A8A;--t-focus:#D1BBDC;--t-primary:#702C91;--t-primary-hover:#9867B0;--t-on-primary:#FFFFFF;--t-on-secondary:#FFFFFF}
   #t20a-btn{position:fixed;left:60px;bottom:10px;z-index:100000;background:var(--t-primary);color:var(--t-on-primary);border:1px solid var(--t-primary);border-radius:4px;padding:7px 12px;font-size:13px;font-weight:600;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.35)}
   #t20a-btn:hover{background:var(--t-primary-hover)}
-  #t20a-panel{position:fixed;left:60px;bottom:50px;z-index:100000;width:460px;max-height:82vh;display:none;flex-direction:column;background:var(--t-bg);color:var(--t-fg);border:1px solid var(--t-border);border-radius:8px;font-size:13px;line-height:1.35;box-shadow:0 8px 24px rgba(0,0,0,.35);overflow-x:hidden;overflow-y:auto}
+  #t20a-panel{position:fixed;left:60px;bottom:50px;z-index:100000;width:460px;max-height:calc(100vh - 60px);display:none;flex-direction:column;background:var(--t-bg);color:var(--t-fg);border:1px solid var(--t-border);border-radius:8px;font-size:13px;line-height:1.35;box-shadow:0 8px 24px rgba(0,0,0,.35);overflow-x:hidden;overflow-y:auto}
   #t20a-panel.open{display:flex}
   #t20a-panel *{box-sizing:border-box}
-  #t20a-panel > *{flex-shrink:0}   /* só a lista encolhe quando a janela bate na altura máxima */
+  /* telas baixas: os botões de importar ficam sempre visíveis; encolhem os filtros (rolam dentro da caixa deles) e a lista */
+  #t20a-panel > *{flex-shrink:0}
+  #t20a-panel > .filters{flex:0 1 auto;min-height:64px;overflow-y:auto;scrollbar-width:thin}
   #t20a-panel header{cursor:move;user-select:none;background:var(--t-bg);color:var(--t-fg);padding:10px 12px;font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--t-border)}
   #t20a-panel header .acoes{display:flex;align-items:center;gap:8px;font-weight:400}
   #t20a-panel header button.tema{position:relative;width:48px;height:24px !important;padding:0 !important;border-radius:12px !important;background:var(--t-bg2) !important;border:1px solid var(--t-border2) !important;color:var(--t-fg2) !important;font-size:12px !important;line-height:22px !important;cursor:pointer}
@@ -154,7 +156,7 @@
   #t20a-panel button.chip small{font-size:11px;font-weight:400;opacity:.85;margin-left:3px}
   #t20a-panel button:focus-visible,#t20a-panel input:focus-visible,#t20a-panel select:focus-visible{outline:2px solid var(--t-focus) !important;outline-offset:1px}
   #t20a-count{color:var(--t-fg2);font-size:12px;margin-left:auto}
-  #t20a-panel > #t20a-list{overflow:auto;flex:1 1 auto;min-height:120px;max-height:55vh;background:var(--t-bg)}
+  #t20a-panel > #t20a-list{overflow:auto;flex:1 4 240px;min-height:110px;max-height:55vh;background:var(--t-bg)}
   #t20a-list div{padding:5px 12px;cursor:pointer;border-bottom:1px solid var(--t-border);color:var(--t-fg)}
   #t20a-list div:hover{background:var(--t-hover)}
   #t20a-list div.sel{background:var(--t-primary);color:var(--t-on-primary)}
@@ -335,7 +337,7 @@
       x = Math.max(0, Math.min(limDir() - btn.offsetWidth - 4, x)); y = Math.max(0, Math.min(window.innerHeight - btn.offsetHeight, y));
       btn.style.left = x + 'px'; btn.style.top = y + 'px'; btn.style.bottom = 'auto';
       if (janela) return;
-      const ph = Math.min(panel.offsetHeight || 500, window.innerHeight * 0.82);
+      const ph = Math.min(panel.offsetHeight || 500, window.innerHeight - 60);
       poeJanela(x, y > ph + 10 ? y - ph - 6 : y + btn.offsetHeight + 6);
     };
     const ajusta = () => {   // reencaixa ao abrir, ao redimensionar e quando o chat abre/fecha
@@ -348,8 +350,11 @@
     window.addEventListener('resize', ajusta);
     const sb = document.getElementById('rightsidebar');
     if (sb && window.ResizeObserver) new ResizeObserver(ajusta).observe(sb);
+    // a janela cresce depois de aberta (detalhes da ameaça, linhas de "ficha existente"): sem isso o fim,
+    // com os botões de importar, saía da tela
+    if (window.ResizeObserver) new ResizeObserver(() => { if (panel.classList.contains('open')) ajusta(); }).observe(panel);
     let drag = null, moved = false;
-    btn.addEventListener('mousedown', (e) => { drag = { alvo: 'btn', dx: e.clientX - btn.offsetLeft, dy: e.clientY - btn.offsetTop }; moved = false; e.preventDefault(); });
+    btn.addEventListener('mousedown', (e) => { if (e.button !== 0) return; drag = { alvo: 'btn', x0: e.clientX, y0: e.clientY, dx: e.clientX - btn.offsetLeft, dy: e.clientY - btn.offsetTop }; moved = false; e.preventDefault(); });
     const cab = panel.querySelector('header');
     cab.title = 'Arraste para mover a janela (duplo clique volta para junto do botão)';
     cab.addEventListener('mousedown', (e) => {
@@ -366,7 +371,10 @@
     window.addEventListener('mousemove', (e) => {
       if (!drag) return;
       if (drag.alvo === 'janela') janela = poeJanela(e.clientX - drag.dx, e.clientY - drag.dy);
-      else { moved = true; place(e.clientX - drag.dx, e.clientY - drag.dy); }
+      else {   // até 5 px é clique com a mão tremendo, não arrasto: senão o clique seguinte é ignorado e a janela não abre
+        if (!moved && Math.hypot(e.clientX - drag.x0, e.clientY - drag.y0) < 5) return;
+        moved = true; place(e.clientX - drag.dx, e.clientY - drag.dy);
+      }
     });
     window.addEventListener('mouseup', () => {
       if (drag && drag.alvo === 'janela' && janela) salva('t20a-janela', janela);
