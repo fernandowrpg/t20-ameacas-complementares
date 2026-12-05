@@ -11,9 +11,17 @@ Extensão que importa para o Roll20 as ameaças de Tormenta20 reunidas dos repos
 | Revista Tormenta20 #13 a #20 | 76 |
 | Tormenta20 Jogo do Ano (livro básico, PDF) | 80 |
 
+## Novidades da 2.2.4
+
+- **A janela abre sempre.** Antes, se o mouse mexia um pouco durante o clique, a extensão entendia que você estava arrastando o botão e a janela não abria. Agora só conta como arrasto a partir de 5 px de movimento.
+- **Os botões de importar ficam sempre visíveis**, mesmo em telas baixas (ex.: notebook 1366×768). Quando falta espaço, a lista de resultados encolhe e, depois, os filtros, que rolam dentro da caixa deles.
+- A janela volta para dentro da tela quando cresce depois de aberta (ao escolher uma ameaça ou **Importar em ficha existente**) e não começa mais acima do topo da tela.
+
+Versões anteriores e os pacotes de cada uma estão nas [releases](https://github.com/fernandowrpg/t20-ameacas-complementares/releases) com tag `roll20-v…`.
+
 ## Uso
 
-Na sala do Roll20, o botão vermelho **Ameaças T20** (arrastável) abre o painel:
+Na sala do Roll20, o botão **Ameaças T20** (arrastável) abre o painel:
 
 - janela arrastável pelo título (não passa por cima do chat; duplo clique no título a devolve para junto do botão);
 - busca por nome e filtros em botões liga/desliga por **Fonte**, **Tipo**, **Subtipo** (mostra só os subtipos dos tipos marcados), **Categoria** (Solo, Especial, Lacaio) e **ND** (faixa com mínimo e máximo; cada filtro ocupa uma linha que rola para os lados);
@@ -25,7 +33,9 @@ Criar ficha nova exige ser Mestre da campanha.
 
 ## Instalação
 
-Os pacotes ficam em `roll20/dist/` no repositório `t20-exports`. Se a pasta não existir, gere os pacotes primeiro, a partir da raiz do repositório:
+Baixe os pacotes da [última release da extensão](https://github.com/fernandowrpg/t20-ameacas-complementares/releases/tag/roll20-v2.2.4): `ameacas-t20-roll20-chrome-<versão>.zip` (extraia numa pasta) e `ameacas-t20-roll20-firefox-<versão>.xpi`.
+
+Para gerar os pacotes a partir do repositório, eles ficam em `roll20/dist/`. Rode, na raiz do repositório:
 
 ```powershell
 python roll20/ferramentas/empacotar.py
@@ -35,10 +45,10 @@ python roll20/ferramentas/empacotar.py
 
 1. Abra `chrome://extensions`.
 2. Ligue **Modo do desenvolvedor**, no canto superior direito.
-3. Clique em **Carregar sem compactação** e escolha a pasta `roll20/dist/chrome`. Escolha a pasta, não o `.zip`.
-4. Abra ou recarregue a sala no Roll20. O botão vermelho **Ameaças T20** aparece no canto inferior esquerdo.
+3. Clique em **Carregar sem compactação** e escolha a pasta extraída do `.zip` (ou `roll20/dist/chrome`). Escolha a pasta, não o `.zip`.
+4. Abra ou recarregue a sala no Roll20. O botão **Ameaças T20** aparece no canto inferior esquerdo.
 
-A extensão continua instalada quando você fecha o Chrome. Para atualizar, gere os pacotes de novo e clique em **↻ Recarregar** no cartão da extensão em `chrome://extensions`.
+A extensão continua instalada quando você fecha o Chrome. Para atualizar, troque os arquivos da pasta pelos da versão nova e clique em **↻ Recarregar** no cartão da extensão em `chrome://extensions`.
 
 ### Firefox
 
@@ -62,6 +72,8 @@ Escolha uma destas opções:
 
 - Criar ficha nova exige ser Mestre da campanha.
 - Se o botão não aparecer, recarregue a página da sala. A extensão só funciona nas páginas `app.roll20.net/editor`.
+- Se a janela não abrir ou os botões de importar não aparecerem, confira se a versão instalada é a 2.2.4 ou mais nova (em `chrome://extensions` ou `about:debugging`).
+- Para devolver a janela para junto do botão, dê um duplo clique no título dela.
 
 ## Atualizar os dados
 
